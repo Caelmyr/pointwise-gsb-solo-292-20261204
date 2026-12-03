@@ -1,0 +1,12 @@
+name: nematicweave-292
+services:
+  workbench:
+    image: nematicweave:292
+    build: .
+    network_mode: bridge
+    ports:
+      - "127.0.0.1:${NEMATICWEAVE_HOST_PORT:-20692}:8080"
+    volumes:
+      - microscopy-library:/workbench
+volumes:
+  microscopy-library:

@@ -1,0 +1,4 @@
+.wheelhouse/
+__pycache__/
+microscope-data/
+.venv/

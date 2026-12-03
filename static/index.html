@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NematicWeave</title>
+<link rel="stylesheet" href="/static/workbench.css">
+<script src="/static/workbench.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="/" aria-label="NematicWeave home">
+    <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span>NematicWeave</span>
+  </a>
+  <nav aria-label="Workbench views"><button type="button" data-tab="source" aria-current="page">Originals</button><button type="button" data-tab="analysis">Measurements</button><button type="button" data-tab="findings">Saved findings</button></nav>
+  <button class="quiet" type="button" id="exchange-open">Restore evidence</button>
+</header>
+<div class="layout">
+  <aside aria-label="Original library" class="library">
+    <div class="library-title"><h2>Original library</h2><button class="icon" type="button" id="native-open" aria-label="Import original" title="Import original">＋</button></div>
+    <div id="capture-list" class="capture-list"></div>
+    <details id="examples" open>
+      <summary>Teaching originals</summary>
+      <div id="example-list" class="capture-list examples"></div>
+    </details>
+  </aside>
+  <main>
+    <header class="titlebar"><div><h1 id="capture-title">Polarization microscope</h1><p id="capture-desc">Choose an original or open a teaching sample.</p></div><a id="archive-download" hidden>Download original</a></header>
+    <section id="main-content" aria-live="polite"></section>
+  </main>
+</div>
+<div class="message" id="notice" role="status" hidden></div>
+<dialog id="native-dialog">
+  <form method="dialog"><button class="icon close" aria-label="Close">×</button></form>
+  <h2>Import original microscope archive</h2>
+  <form id="native-import"><label>Original ZIP<input type="file" name="archive" accept=".zip" required></label><button type="submit" class="primary">Open original</button></form>
+</dialog>
+<dialog id="exchange-dialog">
+  <form method="dialog"><button class="icon close" aria-label="Close">×</button></form>
+  <h2>Restore evidence</h2>
+  <form id="exchange-import"><label>Portable evidence ZIP<input type="file" name="archive" accept=".zip" required></label><button type="submit">Check archive</button><button type="button" id="restore-checked" class="primary" hidden>Restore verified originals</button></form>
+  <div id="exchange-details"></div>
+</dialog>
+</body>
+</html>
