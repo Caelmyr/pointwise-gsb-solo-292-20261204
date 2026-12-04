@@ -47,6 +47,8 @@ function viewMetrics(result){if(!result)return [];
 }
 function evidenceRows(result){const s=result.measurement;
  if(s.samples)return [s.samples,['sample','original_xy','supported','director_axis_degrees','sensor_role']];
+ if(s.receiver_ledger)return [s.receiver_ledger,['receiver','decision','evidence_case','Q_min','Q_max','conflict_cells','R_guard_supported','L_guard_supported','J_guard_supported']];
+ if(s.strip_menu)return [s.strip_menu,['lane','upper_center_x','lower_center_x','width_px','slope_dx_dy','gate_legal','robust_missing_stations_covered','robust_full_cover','tightest_margin_cells']];
  if(s.section_samples)return [s.section_samples,['sample','original_xy','supported','distance_um','director_axis_degrees']];
  if(s.observed_markers)return [s.observed_markers.map(item=>({marker:item.source.marker,used_for_fit:item.fit_used,reference_xy:item.source.actual_original_xy,actual_return_xy:item.current.actual_original_xy,distance_um:item.relative_distance_um})),null];
  if(s.reported_charge_components)return [s.reported_charge_components,['component_id','signed_charge','centre_original_xy','contour_area_count']];

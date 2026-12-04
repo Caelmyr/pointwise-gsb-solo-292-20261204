@@ -1,0 +1,267 @@
+{
+ "measure_result": {
+  "independent_original_sha256": [],
+  "measurement": {
+   "complete_registered_support": false,
+   "covered_native_pixels": 0,
+   "expected_angle_degrees": 5.443099,
+   "native_anchor_xy": [
+    69,
+    82
+   ],
+   "native_point_reading": {
+    "axis_bound_degrees": null,
+    "axis_in_principal_equivalence_degrees": null,
+    "column_row": [
+     69,
+     82
+    ],
+    "fit_residual": null,
+    "input_exposures": [
+     {
+      "calibrated_fraction": null,
+      "camera_x_y": [
+       69,
+       82
+      ],
+      "center_has_calibrated_reading": false,
+      "dark_adu": 812,
+      "flat_adu": 46069,
+      "id": "angle-0",
+      "native_angle_degrees": 0.0,
+      "optical_uncertainty": null,
+      "original_mask_admits_sample": false,
+      "raw_adu": 812
+     },
+     {
+      "calibrated_fraction": null,
+      "camera_x_y": [
+       69,
+       82
+      ],
+      "center_has_calibrated_reading": false,
+      "dark_adu": 812,
+      "flat_adu": 46069,
+      "id": "angle-1",
+      "native_angle_degrees": 45.0,
+      "optical_uncertainty": null,
+      "original_mask_admits_sample": false,
+      "raw_adu": 812
+     },
+     {
+      "calibrated_fraction": null,
+      "camera_x_y": [
+       69,
+       82
+      ],
+      "center_has_calibrated_reading": false,
+      "dark_adu": 812,
+      "flat_adu": 46069,
+      "id": "angle-2",
+      "native_angle_degrees": 90.0,
+      "optical_uncertainty": null,
+      "original_mask_admits_sample": false,
+      "raw_adu": 812
+     },
+     {
+      "calibrated_fraction": null,
+      "camera_x_y": [
+       69,
+       82
+      ],
+      "center_has_calibrated_reading": false,
+      "dark_adu": 812,
+      "flat_adu": 46069,
+      "id": "angle-3",
+      "native_angle_degrees": 135.0,
+      "optical_uncertainty": null,
+      "original_mask_admits_sample": false,
+      "raw_adu": 812
+     }
+    ],
+    "physical_position_um": [
+     234.6,
+     278.8
+    ],
+    "q": null,
+    "support": "fewer than three usable native observations",
+    "u": null
+   },
+   "original_source_sha256": "940023d9b48d04a4638285602b35c85e2861572a3450621a31e236eecb93339b",
+   "phase_harmonic": 1,
+   "reason": "There is no current original support at the named axis site.",
+   "reference_tolerance_degrees": 8.0,
+   "requested_native_pixels": 1,
+   "requested_support_radius_px": 0,
+   "status": "pending"
+  },
+  "native_source_sha256": "940023d9b48d04a4638285602b35c85e2861572a3450621a31e236eecb93339b",
+  "operation": "anchor",
+  "synthetic": true,
+  "title": "Measure independent easy axis"
+ },
+ "recipe": {
+  "operation": "anchor",
+  "related_capture_ids": [],
+  "settings": {
+   "anchor_box_radius_px": 0,
+   "angle_tolerance_degrees": 8.0,
+   "angle_zero_degrees": 0,
+   "detector_accuracy_adu": 2,
+   "director_rod_size_px": 7.4,
+   "director_rod_spacing_px": 10,
+   "expected_axis_degrees": 5.443099,
+   "maximum_analyzer_condition": 40.0,
+   "maximum_fit_residual": 0.012,
+   "maximum_phase_error_degrees": 28,
+   "minimum_modulation": 0.012,
+   "minimum_reference_span_adu": 1024,
+   "preview_layer": "axis",
+   "preview_scale": 2,
+   "saturation_adu": 65000,
+   "show_director_rods": false,
+   "site_xy": [
+    69,
+    82
+   ]
+  }
+ },
+ "finding": {
+  "capture_id": "nw-940023d9b48d04a4638285602b35",
+  "created_at": "2026-12-04T05:12:59+00:00",
+  "id": "finding-14f553315b406e942b85cd75a9554a",
+  "image_sha256": "3fb4be60d11e5d81e17156d4b9fb6cfa6d05ad21a666e29da65505161b67c2e4",
+  "label": "N-7 真轴对照·hold 偏置包 (69,82) 无支持（旧流程保留缺证）",
+  "recipe": {
+   "operation": "anchor",
+   "related_capture_ids": [],
+   "settings": {
+    "anchor_box_radius_px": 0,
+    "angle_tolerance_degrees": 8.0,
+    "angle_zero_degrees": 0,
+    "detector_accuracy_adu": 2,
+    "director_rod_size_px": 7.4,
+    "director_rod_spacing_px": 10,
+    "expected_axis_degrees": 5.443099,
+    "maximum_analyzer_condition": 40.0,
+    "maximum_fit_residual": 0.012,
+    "maximum_phase_error_degrees": 28,
+    "minimum_modulation": 0.012,
+    "minimum_reference_span_adu": 1024,
+    "preview_layer": "axis",
+    "preview_scale": 2,
+    "saturation_adu": 65000,
+    "show_director_rods": false,
+    "site_xy": [
+     69,
+     82
+    ]
+   }
+  },
+  "replay_hash": "66c4f4e3dff108360a1aab42f715e2ce8551b93f313e046a0da9bb30a7da7ae8",
+  "result": {
+   "independent_original_sha256": [],
+   "measurement": {
+    "complete_registered_support": false,
+    "covered_native_pixels": 0,
+    "expected_angle_degrees": 5.443099,
+    "native_anchor_xy": [
+     69,
+     82
+    ],
+    "native_point_reading": {
+     "axis_bound_degrees": null,
+     "axis_in_principal_equivalence_degrees": null,
+     "column_row": [
+      69,
+      82
+     ],
+     "fit_residual": null,
+     "input_exposures": [
+      {
+       "calibrated_fraction": null,
+       "camera_x_y": [
+        69,
+        82
+       ],
+       "center_has_calibrated_reading": false,
+       "dark_adu": 812,
+       "flat_adu": 46069,
+       "id": "angle-0",
+       "native_angle_degrees": 0.0,
+       "optical_uncertainty": null,
+       "original_mask_admits_sample": false,
+       "raw_adu": 812
+      },
+      {
+       "calibrated_fraction": null,
+       "camera_x_y": [
+        69,
+        82
+       ],
+       "center_has_calibrated_reading": false,
+       "dark_adu": 812,
+       "flat_adu": 46069,
+       "id": "angle-1",
+       "native_angle_degrees": 45.0,
+       "optical_uncertainty": null,
+       "original_mask_admits_sample": false,
+       "raw_adu": 812
+      },
+      {
+       "calibrated_fraction": null,
+       "camera_x_y": [
+        69,
+        82
+       ],
+       "center_has_calibrated_reading": false,
+       "dark_adu": 812,
+       "flat_adu": 46069,
+       "id": "angle-2",
+       "native_angle_degrees": 90.0,
+       "optical_uncertainty": null,
+       "original_mask_admits_sample": false,
+       "raw_adu": 812
+      },
+      {
+       "calibrated_fraction": null,
+       "camera_x_y": [
+        69,
+        82
+       ],
+       "center_has_calibrated_reading": false,
+       "dark_adu": 812,
+       "flat_adu": 46069,
+       "id": "angle-3",
+       "native_angle_degrees": 135.0,
+       "optical_uncertainty": null,
+       "original_mask_admits_sample": false,
+       "raw_adu": 812
+      }
+     ],
+     "physical_position_um": [
+      234.6,
+      278.8
+     ],
+     "q": null,
+     "support": "fewer than three usable native observations",
+     "u": null
+    },
+    "original_source_sha256": "940023d9b48d04a4638285602b35c85e2861572a3450621a31e236eecb93339b",
+    "phase_harmonic": 1,
+    "reason": "There is no current original support at the named axis site.",
+    "reference_tolerance_degrees": 8.0,
+    "requested_native_pixels": 1,
+    "requested_support_radius_px": 0,
+    "status": "pending"
+   },
+   "native_source_sha256": "940023d9b48d04a4638285602b35c85e2861572a3450621a31e236eecb93339b",
+   "operation": "anchor",
+   "synthetic": true,
+   "title": "Measure independent easy axis"
+  },
+  "source_ids": [
+   "nw-940023d9b48d04a4638285602b35"
+  ]
+ }
+}

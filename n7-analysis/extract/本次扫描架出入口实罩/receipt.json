@@ -1,0 +1,19 @@
+{
+  "format": "n7-one-strip-holder-proof-v1",
+  "synthetic": true,
+  "same_native_sha256": "6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2",
+  "gate_rows": [
+    47,
+    117
+  ],
+  "width_limits_px": [
+    8.0,
+    27.0
+  ],
+  "angle_max_x_shift_per_y": 0.26,
+  "maximum_register_shift_after_fitting_px": 0.25,
+  "original_inventory": {
+    "gate-open.png": "7c6bca80a877c9fb15547d5d37820cb5e1ada8f271e33a1e438cdab238d690f4",
+    "gate-measured.png": "165f21b2ff5b9c06680ccbcee8f9bdf1c179ae8aedce0fddb682b0c56ad75e0d"
+  }
+}

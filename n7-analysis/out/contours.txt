@@ -1,0 +1,58 @@
+key nw-6e4273bb84f04a1a6ef91630978b fp 6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2 shape (136, 196) microscope crossed
+supported pixels 6266 status counts {0: 6266, 1: 896, 2: 0, 3: 0, 4: 19494, 5: 0}
+
+=== LEFT ring center=[49, 82] ===
+stations 177 supported 155 missing 22
+  miss station  78 angle_param  -21.356 deg  nearest_xy=(69,90)  drawn=(69.489,90.012) status=1
+  miss station  79 angle_param  -19.322 deg  nearest_xy=(70,89)  drawn=(69.761,89.279) status=1
+  miss station  80 angle_param  -17.288 deg  nearest_xy=(70,89)  drawn=(70.006,88.538) status=1
+  miss station  81 angle_param  -15.254 deg  nearest_xy=(70,88)  drawn=(70.225,87.788) status=1
+  miss station  82 angle_param  -13.220 deg  nearest_xy=(70,87)  drawn=(70.417,87.031) status=1
+  miss station  83 angle_param  -11.186 deg  nearest_xy=(71,86)  drawn=(70.582,86.268) status=1
+  miss station  84 angle_param   -9.153 deg  nearest_xy=(71,85)  drawn=(70.720,85.499) status=1
+  miss station  85 angle_param   -7.119 deg  nearest_xy=(71,85)  drawn=(70.830,84.726) status=1
+  miss station  86 angle_param   -5.085 deg  nearest_xy=(71,84)  drawn=(70.913,83.950) status=1
+  miss station  87 angle_param   -3.051 deg  nearest_xy=(71,83)  drawn=(70.969,83.171) status=1
+  miss station  88 angle_param   -1.017 deg  nearest_xy=(71,82)  drawn=(70.997,82.390) status=1
+  miss station  89 angle_param    1.017 deg  nearest_xy=(71,82)  drawn=(70.997,81.610) status=1
+  miss station  90 angle_param    3.051 deg  nearest_xy=(71,81)  drawn=(70.969,80.829) status=1
+  miss station  91 angle_param    5.085 deg  nearest_xy=(71,80)  drawn=(70.913,80.050) status=1
+  miss station  92 angle_param    7.119 deg  nearest_xy=(71,79)  drawn=(70.830,79.274) status=1
+  miss station  93 angle_param    9.153 deg  nearest_xy=(71,79)  drawn=(70.720,78.501) status=1
+  miss station  94 angle_param   11.186 deg  nearest_xy=(71,78)  drawn=(70.582,77.732) status=1
+  miss station  95 angle_param   13.220 deg  nearest_xy=(70,77)  drawn=(70.417,76.969) status=1
+  miss station  96 angle_param   15.254 deg  nearest_xy=(70,76)  drawn=(70.225,76.212) status=1
+  miss station  97 angle_param   17.288 deg  nearest_xy=(70,75)  drawn=(70.006,75.462) status=1
+  miss station  98 angle_param   19.322 deg  nearest_xy=(70,75)  drawn=(69.761,74.721) status=1
+  miss station  99 angle_param   21.356 deg  nearest_xy=(69,74)  drawn=(69.489,73.988) status=1
+  linear missing segments (i0,i1,count): [(78, 99, 22)]
+  missing xy bbox x 69 71  y 74 90
+  missing unique cells: [(69, 74), (69, 90), (70, 75), (70, 76), (70, 77), (70, 87), (70, 88), (70, 89), (71, 78), (71, 79), (71, 80), (71, 81), (71, 82), (71, 83), (71, 84), (71, 85), (71, 86)]
+
+=== RIGHT ring center=[141, 82] ===
+stations 177 supported 155 missing 22
+  miss station  78 angle_param  -21.356 deg  nearest_xy=(161,90)  drawn=(161.489,90.012) status=1
+  miss station  79 angle_param  -19.322 deg  nearest_xy=(162,89)  drawn=(161.761,89.279) status=1
+  miss station  80 angle_param  -17.288 deg  nearest_xy=(162,89)  drawn=(162.006,88.538) status=1
+  miss station  81 angle_param  -15.254 deg  nearest_xy=(162,88)  drawn=(162.225,87.788) status=1
+  miss station  82 angle_param  -13.220 deg  nearest_xy=(162,87)  drawn=(162.417,87.031) status=1
+  miss station  83 angle_param  -11.186 deg  nearest_xy=(163,86)  drawn=(162.582,86.268) status=1
+  miss station  84 angle_param   -9.153 deg  nearest_xy=(163,85)  drawn=(162.720,85.499) status=1
+  miss station  85 angle_param   -7.119 deg  nearest_xy=(163,85)  drawn=(162.830,84.726) status=1
+  miss station  86 angle_param   -5.085 deg  nearest_xy=(163,84)  drawn=(162.913,83.950) status=1
+  miss station  87 angle_param   -3.051 deg  nearest_xy=(163,83)  drawn=(162.969,83.171) status=1
+  miss station  88 angle_param   -1.017 deg  nearest_xy=(163,82)  drawn=(162.997,82.390) status=1
+  miss station  89 angle_param    1.017 deg  nearest_xy=(163,82)  drawn=(162.997,81.610) status=1
+  miss station  90 angle_param    3.051 deg  nearest_xy=(163,81)  drawn=(162.969,80.829) status=1
+  miss station  91 angle_param    5.085 deg  nearest_xy=(163,80)  drawn=(162.913,80.050) status=1
+  miss station  92 angle_param    7.119 deg  nearest_xy=(163,79)  drawn=(162.830,79.274) status=1
+  miss station  93 angle_param    9.153 deg  nearest_xy=(163,79)  drawn=(162.720,78.501) status=1
+  miss station  94 angle_param   11.186 deg  nearest_xy=(163,78)  drawn=(162.582,77.732) status=1
+  miss station  95 angle_param   13.220 deg  nearest_xy=(162,77)  drawn=(162.417,76.969) status=1
+  miss station  96 angle_param   15.254 deg  nearest_xy=(162,76)  drawn=(162.225,76.212) status=1
+  miss station  97 angle_param   17.288 deg  nearest_xy=(162,75)  drawn=(162.006,75.462) status=1
+  miss station  98 angle_param   19.322 deg  nearest_xy=(162,75)  drawn=(161.761,74.721) status=1
+  miss station  99 angle_param   21.356 deg  nearest_xy=(161,74)  drawn=(161.489,73.988) status=1
+  linear missing segments (i0,i1,count): [(78, 99, 22)]
+  missing xy bbox x 161 163  y 74 90
+  missing unique cells: [(161, 74), (161, 90), (162, 75), (162, 76), (162, 77), (162, 87), (162, 88), (162, 89), (163, 78), (163, 79), (163, 80), (163, 81), (163, 82), (163, 83), (163, 84), (163, 85), (163, 86)]

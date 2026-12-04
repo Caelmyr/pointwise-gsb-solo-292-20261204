@@ -1,0 +1,61 @@
+ * Serving Flask app 'nematicweave.web'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:20692
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [04/Dec/2026 05:11:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:43] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:43] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:43] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:43] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:44] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:44] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:11:44] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:58] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:58] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:58] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:58] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:58] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:58] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-c8896a19f590c38f5b0e38df50d2/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-c8896a19f590c38f5b0e38df50d2/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-5f8e7cec35016ad3162a34278cc9/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-5f8e7cec35016ad3162a34278cc9/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-940023d9b48d04a4638285602b35/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "POST /api/captures/nw-940023d9b48d04a4638285602b35/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:12:59] "[31m[1mPOST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1[0m" 422 -
+127.0.0.1 - - [04/Dec/2026 05:13:40] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:13:41] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:13:41] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/measure HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:13:42] "POST /api/captures/nw-6e4273bb84f04a1a6ef91630978b/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:18] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:18] "GET /api/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-0c291fc2d7dcd7e453584a5951ae8d/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-799ca9ab2f6390c18b75a1e5ea96ce/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-14f553315b406e942b85cd75a9554a/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-2f469485b94f7a45f157723ab5c578/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-e0de4b41ca8b6910bbd2285c50b5ea/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-f8fab2c945ba3831b8c04b11e6b27b/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-3e93c5a0a6b35ec33d15266892a717/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:19] "GET /api/findings/finding-5e2c2229265ab35aa75bf5ec739e2d/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:20] "GET /api/findings/finding-ad833b127a6c21501fd9ff8fa2219a/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:20] "GET /api/findings/finding-799ca9ab2f6390c18b75a1e5ea96ce/preview HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:14:20] "GET /api/findings/finding-0c291fc2d7dcd7e453584a5951ae8d/preview HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:15:34] "[31m[1mGET /api/captures/nw-6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2 HTTP/1.1[0m" 422 -
+127.0.0.1 - - [04/Dec/2026 05:15:34] "GET /static/workbench.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:15:57] "[31m[1mGET /api/captures/nw-6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2 HTTP/1.1[0m" 422 -
+127.0.0.1 - - [04/Dec/2026 05:15:57] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:16:21] "GET /api/captures/nw-6e4273bb84f04a1a6ef91630978b HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-0c291fc2d7dcd7e453584a5951ae8d/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-799ca9ab2f6390c18b75a1e5ea96ce/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-14f553315b406e942b85cd75a9554a/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-2f469485b94f7a45f157723ab5c578/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-e0de4b41ca8b6910bbd2285c50b5ea/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-f8fab2c945ba3831b8c04b11e6b27b/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-3e93c5a0a6b35ec33d15266892a717/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-5e2c2229265ab35aa75bf5ec739e2d/exchange HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:18:49] "GET /api/findings/finding-ad833b127a6c21501fd9ff8fa2219a/exchange HTTP/1.1" 200 -

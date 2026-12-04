@@ -1,0 +1,18 @@
+N-7 review bundle manifest
+========================================
+INPUT S41-当次旋偏接收原件.zip  e8b0f83f1bcd20b3275f575342c888ae5ec290fe2ad48f48621b7f832ab6b0b5  7678B
+INPUT S42-当次旋偏接收原件.zip  f121ec791d0c161d05604f4cde07c5074d2b4d98079e2fc55deaa06453047a68  7682B
+INPUT S43-当次旋偏接收原件.zip  0d4053605a5c83795b1d8d2715a451ad3d74ac03be3560cfbfdffba9bca8936a  7607B
+INPUT S44-当次旋偏接收原件.zip  222f9a8db329a7d7904e00c97b2f63b9d771c5cf9e157df63ccf4c1ad5b1a4bf  7587B
+INPUT S45-当次旋偏接收原件.zip  ec5b65f8c31260795a9b3b5ae001f175d805de76b7b77e9e04e3a6b749924a2b  7680B
+INPUT S46-当次旋偏接收原件.zip  d8271c460dab399ed508e6c82fb5bcab448250c5107ac236895eac50cf6c9ccd  7523B
+INPUT n7-crossed-native.zip  6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2  57218B
+INPUT n7-current-anchoring-accept.zip  c8896a19f590c38f5b0e38df50d22cfbfb53531000723e81dbc9a43943862249  5491B
+INPUT n7-current-anchoring-hold.zip  940023d9b48d04a4638285602b35c85e2861572a3450621a31e236eecb93339b  5618B
+INPUT n7-current-anchoring-reject.zip  5f8e7cec35016ad3162a34278cc9dcc3e7044d59f162fcf45e4397cc1e8564b7  5491B
+INPUT n7-one-window-left-charge.zip  34924f53085add80b493edf4dd59444bf97395a3edbb961aba1637bd4fed79dc  17458B
+INPUT n7-one-window-left-flat.zip  740cd5a68a604ad8ad7c366af3d98951e7b0c859e003384e530584c587cb3458  17813B
+INPUT n7-one-window-right-charge.zip  d24351240658c33c16c47690c04ce94e22ccfb375bc25fcbb11a7348e458b23b  17174B
+INPUT 本次扫描架出入口实罩.zip  b52e5dbf73860d13da8e1c3009acd004bb844b2d1528eca9fb662a0ba210b7bc  954B
+
+See /workspace/microscope-data for the live SQLite store; 9 findings verified exact-replay.

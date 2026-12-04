@@ -1,0 +1,83 @@
+[
+ {
+  "finding_id": "finding-0c291fc2d7dcd7e453584a5951ae8d",
+  "operation": "n7-receiver",
+  "label": "N-7 本次接收·S41-S46 旋向口R/L+实总光J 真原格区间台账：接S41/S44/S46 退S42/S45 待补S43",
+  "capture_id": "nw-6e4273bb84f04a1a6ef91630978b",
+  "created_at": "2026-12-04T05:13:42+00:00",
+  "replay_hash": "af4121ff88a6f829cc502e258b0f93bdc8c700841ff587de5e7e464ec4cd68ab",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-799ca9ab2f6390c18b75a1e5ea96ce",
+  "operation": "n7-strip",
+  "label": "N-7 本趟采用带位·左车道(64.5,47)->(78.5,117) w12 实打带 + 单袋重放复算左圈有号荷(+1/2)",
+  "capture_id": "nw-6e4273bb84f04a1a6ef91630978b",
+  "created_at": "2026-12-04T05:13:41+00:00",
+  "replay_hash": "e74c2dbb0456bc03b03d363e5e0b180af20cedf564625ffdb33648868d12eab5",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-14f553315b406e942b85cd75a9554a",
+  "operation": "anchor",
+  "label": "N-7 真轴对照·hold 偏置包 (69,82) 无支持（旧流程保留缺证）",
+  "capture_id": "nw-940023d9b48d04a4638285602b35",
+  "created_at": "2026-12-04T05:12:59+00:00",
+  "replay_hash": "66c4f4e3dff108360a1aab42f715e2ce8551b93f313e046a0da9bb30a7da7ae8",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-2f469485b94f7a45f157723ab5c578",
+  "operation": "paired-loop",
+  "label": "N-7 右圈-1/2固定缺陷记录（主包×右补照 Independent contour revisit）",
+  "capture_id": "nw-6e4273bb84f04a1a6ef91630978b",
+  "created_at": "2026-12-04T05:12:59+00:00",
+  "replay_hash": "ab132aeb7e147ea8d7b7dca3b81b0e94f5065b504185b97053bbbb5257d8be90",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-e0de4b41ca8b6910bbd2285c50b5ea",
+  "operation": "anchor",
+  "label": "N-7 真轴对照·reject 偏置包（错轴约90°，旧流程应拒）",
+  "capture_id": "nw-5f8e7cec35016ad3162a34278cc9",
+  "created_at": "2026-12-04T05:12:59+00:00",
+  "replay_hash": "2a99bf866a0ffcf1aab165dfce3d422f378e971eff16381a4040ceb26e4ae2f1",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-f8fab2c945ba3831b8c04b11e6b27b",
+  "operation": "anchor",
+  "label": "N-7 真轴·独立偏置照 accept 包 (69,82) 验 5.443099°±8°",
+  "capture_id": "nw-c8896a19f590c38f5b0e38df50d2",
+  "created_at": "2026-12-04T05:12:59+00:00",
+  "replay_hash": "87143971a91743392367ca9353b7075675afdcb2151fa9b9276744cb78688176",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-3e93c5a0a6b35ec33d15266892a717",
+  "operation": "loop",
+  "label": "N-7 原站·左圈默认177站闭合（原四态缺22站，待本趟带位）",
+  "capture_id": "nw-6e4273bb84f04a1a6ef91630978b",
+  "created_at": "2026-12-04T05:12:58+00:00",
+  "replay_hash": "55f37ead8345f15e2702c68612f28f874da03c6f12f58908e8a01dda9f565dc0",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-5e2c2229265ab35aa75bf5ec739e2d",
+  "operation": "paired-loop",
+  "label": "N-7 已签原圈·左圈+1/2（主包×左补照 Independent contour revisit）",
+  "capture_id": "nw-6e4273bb84f04a1a6ef91630978b",
+  "created_at": "2026-12-04T05:12:58+00:00",
+  "replay_hash": "3b59820681cf7d6d7490dece03dee63a0d52a4be7373dd8f46a98de6983b658e",
+  "exact_replay_after_restart": true
+ },
+ {
+  "finding_id": "finding-ad833b127a6c21501fd9ff8fa2219a",
+  "operation": "loop",
+  "label": "N-7 原站·右圈(141,82)177站闭合（原四态缺22站，待本趟带位）",
+  "capture_id": "nw-6e4273bb84f04a1a6ef91630978b",
+  "created_at": "2026-12-04T05:12:58+00:00",
+  "replay_hash": "50dbc8974021c78fc7a29f541d6ccf879eabda047a57767ed4cc82764fb242f2",
+  "exact_replay_after_restart": true
+ }
+]

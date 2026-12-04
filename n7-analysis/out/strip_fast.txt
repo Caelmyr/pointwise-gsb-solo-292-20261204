@@ -1,0 +1,62 @@
+
+=== LEFT: total legal-ish strips 707886, robust-full 499718
+ top robust-full (w,cu,cl,slope,robCov,minMargin,nomCov,nomMin):
+  w=18.25 cu= 64.40 cl= 77.40 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=17.75 cu= 64.15 cl= 77.15 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=17.25 cu= 63.90 cl= 76.90 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=16.75 cu= 63.65 cl= 76.65 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=16.25 cu= 63.40 cl= 76.40 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=15.75 cu= 63.15 cl= 76.15 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=18.25 cu= 64.45 cl= 77.40 slope=0.185 rob=22 minM=+5.470 nom=22 nomM=+5.720
+  w=17.75 cu= 64.20 cl= 77.15 slope=0.185 rob=22 minM=+5.470 nom=22 nomM=+5.720
+  w=17.25 cu= 63.95 cl= 76.90 slope=0.185 rob=22 minM=+5.470 nom=22 nomM=+5.720
+  w=16.75 cu= 63.70 cl= 76.65 slope=0.185 rob=22 minM=+5.470 nom=22 nomM=+5.720
+ best coverage rows:
+  w=18.25 cu= 64.40 cl= 77.40 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=17.75 cu= 64.15 cl= 77.15 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=17.25 cu= 63.90 cl= 76.90 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=16.75 cu= 63.65 cl= 76.65 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+  w=16.25 cu= 63.40 cl= 76.40 slope=0.186 rob=22 minM=+5.489 nom=22 nomM=+5.739
+
+=== RIGHT: total legal-ish strips 541864, robust-full 413165
+ top robust-full (w,cu,cl,slope,robCov,minMargin,nomCov,nomMin):
+  w=15.25 cu=166.90 cl=156.90 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=15.75 cu=167.15 cl=157.15 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=16.25 cu=167.40 cl=157.40 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=16.75 cu=167.65 cl=157.65 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=17.25 cu=167.90 cl=157.90 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=15.25 cu=166.90 cl=156.95 slope=0.142 rob=22 minM=+5.313 nom=22 nomM=+5.563
+  w=15.75 cu=167.15 cl=157.20 slope=0.142 rob=22 minM=+5.313 nom=22 nomM=+5.563
+  w=16.25 cu=167.40 cl=157.45 slope=0.142 rob=22 minM=+5.313 nom=22 nomM=+5.563
+  w=16.75 cu=167.65 cl=157.70 slope=0.142 rob=22 minM=+5.313 nom=22 nomM=+5.563
+  w=17.25 cu=167.90 cl=157.95 slope=0.142 rob=22 minM=+5.313 nom=22 nomM=+5.563
+ best coverage rows:
+  w=15.25 cu=166.90 cl=156.90 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=15.75 cu=167.15 cl=157.15 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=16.25 cu=167.40 cl=157.40 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=16.75 cu=167.65 cl=157.65 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+  w=17.25 cu=167.90 cl=157.90 slope=0.143 rob=22 minM=+5.332 nom=22 nomM=+5.582
+
+=== fixed run-center command strips ===
+LEFT: cu=64.5 (run (56, 73)), cl=78.5 (run (69, 88)), slope=0.2000
+  w= 8 gateU=True gateL=True robust=21/22 minM=-0.350 nominal=21/22 nomMin=-0.100
+  w= 9 gateU=True gateL=True robust=22/22 minM=+0.150 nominal=22/22 nomMin=+0.400
+  w=10 gateU=True gateL=True robust=22/22 minM=+0.650 nominal=22/22 nomMin=+0.900
+  w=11 gateU=True gateL=True robust=22/22 minM=+1.150 nominal=22/22 nomMin=+1.400
+  w=12 gateU=True gateL=True robust=22/22 minM=+1.650 nominal=22/22 nomMin=+1.900
+  w=14 gateU=True gateL=True robust=22/22 minM=+2.650 nominal=22/22 nomMin=+2.900
+  w=16 gateU=True gateL=True robust=22/22 minM=+3.650 nominal=22/22 nomMin=+3.900
+  w=17 gateU=True gateL=True robust=22/22 minM=+4.150 nominal=22/22 nomMin=+4.400
+  w=18 gateU=True gateL=True robust=22/22 minM=+4.650 nominal=22/22 nomMin=+4.900
+  smallest grid w with robust full + gates: 8.699999999999985  largest: 18.489999999999775
+RIGHT: cu=168.5 (run (160, 177)), cl=158.0 (run (150, 166)), slope=0.1500
+  w= 8 gateU=True gateL=True robust=22/22 minM=+0.300 nominal=22/22 nomMin=+0.550
+  w= 9 gateU=True gateL=True robust=22/22 minM=+0.800 nominal=22/22 nomMin=+1.050
+  w=10 gateU=True gateL=True robust=22/22 minM=+1.300 nominal=22/22 nomMin=+1.550
+  w=11 gateU=True gateL=True robust=22/22 minM=+1.800 nominal=22/22 nomMin=+2.050
+  w=12 gateU=True gateL=True robust=22/22 minM=+2.300 nominal=22/22 nomMin=+2.550
+  w=14 gateU=True gateL=True robust=22/22 minM=+3.300 nominal=22/22 nomMin=+3.550
+  w=16 gateU=True gateL=True robust=22/22 minM=+4.300 nominal=22/22 nomMin=+4.550
+  w=17 gateU=True gateL=True robust=22/22 minM=+4.800 nominal=22/22 nomMin=+5.050
+  w=18 gateU=True gateL=False robust=22/22 minM=+5.300 nominal=22/22 nomMin=+5.550
+  smallest grid w with robust full + gates: 8.0  largest: 17.489999999999796

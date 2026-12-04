@@ -1,0 +1,13 @@
+=== n7-strip ===
+legal True promised 22 / 22 charge 0.5 supported
+SAVED finding-799ca9ab2f6390c18b75a1e5ea96ce e74c2dbb0456bc03
+=== n7-receiver ===
+counts {'accept': 3, 'hold': 1, 'reject': 2} prereq True
+  S41 accept 0.790057 0.809551 conflicts 0
+  S42 reject -0.809551 -0.790057 conflicts 0
+  S43 hold -0.105905 0.903583 conflicts 0
+  S44 accept 0.781378 0.818416 conflicts 0
+  S45 reject 0.7589 0.777626 conflicts 5
+  S46 accept 0.790057 0.809551 conflicts 0
+SAVED finding-0c291fc2d7dcd7e453584a5951ae8d af4121ff88a6f829
+total saved index entries: 2

@@ -1,0 +1,44 @@
+{
+  "format": "n7-physical-polarization-receiver-v1",
+  "synthetic": true,
+  "master_original_sha256": "6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2",
+  "archival_signed_contour_revisit_sha256": "34924f53085add80b493edf4dd59444bf97395a3edbb961aba1637bd4fed79dc",
+  "current_verified_biased_anchoring_original_sha256": "c8896a19f590c38f5b0e38df50d22cfbfb53531000723e81dbc9a43943862249",
+  "current_optical_site_native_xy": [
+    69,
+    82
+  ],
+  "signed_archival_contour": 0.5,
+  "physical_material": "N-7",
+  "current_receiver_id": "S43",
+  "purpose": "N-7 archival left positive winding, optical anchor site (69,82)",
+  "calibration_rectangles_xyxy_inclusive": {
+    "dark": [
+      0,
+      0,
+      3,
+      1
+    ],
+    "full": [
+      6,
+      0,
+      9,
+      1
+    ]
+  },
+  "relative_linear_power_error": 0.004,
+  "positive_circular_handedness_guard_minimum": 0.56,
+  "original_inventory": {
+    "optional-linear/angle-0.png": "7f575fb2da49a090f17c4b24af01d0c1bd2b5d8fdc860c7e4edf88216fa5e73b",
+    "optional-linear/angle-45.png": "a81794c5f72a8caa23d069b04bbb2e230bfbdbc2f74797f183f5e0c0107ce47c",
+    "optional-linear/angle-90.png": "9a64d546106e0a0bfc43076a08244c99dd65f07354d01f53a40cde646941798f",
+    "optional-linear/angle-135.png": "da45f18b1ddbb47a24787e70cdd227ddf456153654e02614df21202dda729f77",
+    "receiver/R-linear.png": "5e5da3cf553e1a4b9cad03b5b892fc8d17d9fd2b1d961b89113cf1315952b6b8",
+    "receiver/R-support.png": "917a2d13d346e41fbc98052e2b1ff966cc19455f6b87bbb3cb7a65ee4a4cd917",
+    "receiver/L-linear.png": "84a3b03a077474c17949c5930f5986045590f19c56d1bef9c82acce1bec39ca0",
+    "receiver/L-support.png": "917a2d13d346e41fbc98052e2b1ff966cc19455f6b87bbb3cb7a65ee4a4cd917",
+    "receiver/J-linear.png": "1cfa473699c2f92265bede9ba0bfb6163086a9476292af9a551b8e6084573e34",
+    "receiver/J-support.png": "f3c66bd254877a47fcb576b1b394decc2ad26df236e0b122370f95f47d0a098d",
+    "receiver/guard.png": "3b8687678105af00218c255da56bb5819c9dc20301ffe139eaf9735374af99e5"
+  }
+}

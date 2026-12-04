@@ -1,0 +1,16 @@
+[
+ {
+  "key": "n7-strip",
+  "finding_id": "finding-799ca9ab2f6390c18b75a1e5ea96ce",
+  "label": "N-7 本趟采用带位·左车道(64.5,47)->(78.5,117) w12 实打带 + 单袋重放复算左圈有号荷(+1/2)",
+  "source": "nw-6e4273bb84f04a1a6ef91630978b",
+  "replay_hash": "e74c2dbb0456bc03b03d363e5e0b180af20cedf564625ffdb33648868d12eab5"
+ },
+ {
+  "key": "n7-receiver",
+  "finding_id": "finding-0c291fc2d7dcd7e453584a5951ae8d",
+  "label": "N-7 本次接收·S41-S46 旋向口R/L+实总光J 真原格区间台账：接S41/S44/S46 退S42/S45 待补S43",
+  "source": "nw-6e4273bb84f04a1a6ef91630978b",
+  "replay_hash": "af4121ff88a6f829cc502e258b0f93bdc8c700841ff587de5e7e464ec4cd68ab"
+ }
+]

@@ -1,0 +1,13 @@
+S41: certified triple cells=128 R+L-J residual mean=+0.00000 max|.|=0.00002
+S42: certified triple cells=128 R+L-J residual mean=+0.00000 max|.|=0.00002
+S43: certified triple cells=64 R+L-J residual mean=+0.00000 max|.|=0.00002
+S44: no all-three-certified guard cells (one port absent)
+S45: certified triple cells=128 R+L-J residual mean=+0.01970 max|.|=0.52211
+S46: certified triple cells=128 R+L-J residual mean=+0.00000 max|.|=0.00002
+max polygon-vs-random bound excursion: 0.0
+S41 Qlo(sum/N)=0.790057 Qhi(sum/N)=0.809551 conflicts=0 decision accept
+S42 Qlo(sum/N)=-0.809551 Qhi(sum/N)=-0.790057 conflicts=0 decision reject
+S43 Qlo(sum/N)=-0.105905 Qhi(sum/N)=0.903583 conflicts=0 decision hold
+S44 Qlo(sum/N)=0.781378 Qhi(sum/N)=0.818416 conflicts=0 decision accept
+S45 Qlo(sum/N)=0.758900 Qhi(sum/N)=0.777626 conflicts=5 decision reject
+S46 Qlo(sum/N)=0.790057 Qhi(sum/N)=0.809551 conflicts=0 decision accept

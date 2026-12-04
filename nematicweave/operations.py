@@ -19,6 +19,8 @@ from .kinetics import compare_kinetic_regions, temporal_region_report
 from .lift import lift_result
 from .metrology import physical_zoom_model, unequal_geometry_return
 from .mixture import orientation_mixture, orientation_repeat
+from .n7mission import receiver_measurement as n7_receiver_measurement
+from .n7mission import strip_measurement as n7_strip_measurement
 from .polarimetry import detector_point, exposure_report, fit_field, map_readout
 from .quality import native_quality_report, paired_quality, threshold_sweep
 from .receiving import compare_qualified_receipt
@@ -140,6 +142,10 @@ for item in (
     Protocol('fresh-axis-receipt','Compare a fresh same-plane receiver','Report definite and uncertain current axis differences, supported by both actual photographs.',OPTICAL,'independent same-plane native capture',
              {'native_bounds':None,'actual_comparison_axis_limit_deg':8.,'minimum_connected_comparison_area':3,'maximum_comparison_site_groups':12,
               'native_receiver_boxes':None,'individual_tolerance_deg':None},'Domain texture'),
+    Protocol('n7-strip','N-7 one-strip placement and replay','Plan the single legal shared strip through the real gate-open masks with the 8-27 cell width, centre-transition slope and +-0.25 drift rules; show which ring stays completable; replay the adopted strip with one historical bag on real original cells and recompute the signed charge, leaving still-unproven angles marked.',('crossed',),None,
+             {'adopted_lane':'left','adopted_width':12.0},'N-7 mission'),
+    Protocol('n7-receiver','N-7 spin-port receiver ledger','Calibrate the S41-S46 independent J/R/L 16-bit receiver originals from the receipt dark/full rectangles, bound the guard-window signed handedness (R-L)/J over all R+L=J-compatible powers with missing-channel intervals, and adjudicate accept/reject/hold against +0.56 after verifying the signed left ring and the 5.443099 deg absolute easy axis.',('crossed',),None,
+             {'receiver_ids':None},'N-7 mission'),
 ):
     PROTOCOLS[item.identity]=item
 
@@ -188,6 +194,10 @@ def _with_default_axis_site(field, controls):
 def _ordinary(acquisition, recipe, related):
     name=recipe['operation']
     controls=recipe['settings']
+    if name=='n7-strip':
+        return n7_strip_measurement(acquisition, controls)
+    if name=='n7-receiver':
+        return n7_receiver_measurement(acquisition, controls)
     if name=='register-stage':
         summary=stage_alignment(acquisition,controls)
         return summary,stage_preview(acquisition,summary,controls)

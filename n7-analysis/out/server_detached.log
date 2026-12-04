@@ -1,0 +1,8 @@
+ * Serving Flask app 'nematicweave.web'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:20692
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [04/Dec/2026 05:30:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:30:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:30:43] "GET /api/findings/finding-799ca9ab2f6390c18b75a1e5ea96ce/replay HTTP/1.1" 200 -

@@ -1,0 +1,19 @@
+building strip result ...
+ADOPTED legal: True slope 0.2 gateU True gateL True promised 22 / 22 tightest {'station_index': 78, 'original_xy': [69, 90], 'robust_margin_cells': 1.65}
+REPLAY decision supported charge 0.5 supported 177 missing 0 overlap conflicts 0
+ARCHIVAL left pair: supported 0.5 177 conflicts 0
+ARCHIVAL right pair: supported -0.5 177
+menu rows: 10
+building receiver result ...
+prerequisites_pass: True arch charge 0.5 supported
+ ANCHOR accept-current accept axis= 5.4438051 bounds= [0.0, 0.020784375547881827] | The entire recorded area supports the required physical axis.
+ ANCHOR reject-wrong-axis reject axis= -84.5561949 bounds= [89.97921562445214, 90.0] | At least one original point proves the current easy axis differs.
+ ANCHOR hold-no-support pending axis= None bounds= None | There is no current original support at the named axis site.
+ LEDGER S41 accept Q 0.790057 0.809551 conflicts 0 all_three_channels_certified_in_guard
+ LEDGER S42 reject Q -0.809551 -0.790057 conflicts 0 flipped_handedness
+ LEDGER S43 hold Q -0.105905 0.903583 conflicts 0 both_spin_ports_missing_on_64_guard_cells_J_only_range[-1,1]
+ LEDGER S44 accept Q 0.781378 0.818416 conflicts 0 L_absent_in_guard_recovered_from_R_and_J_conservation
+ LEDGER S45 reject Q 0.7589 0.777626 conflicts 5 total_light_contradiction
+ LEDGER S46 accept Q 0.790057 0.809551 conflicts 0 all_three_channels_certified_in_guard
+counts {'accept': 3, 'reject': 2, 'hold': 1}
+DONE

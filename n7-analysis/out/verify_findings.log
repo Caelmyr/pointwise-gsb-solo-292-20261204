@@ -1,0 +1,26 @@
+captures in store: 7 | demos: 23
+findings total: 9
+  finding-3e93c5a0a6b35ec33d15266892a717 loop | N-7 原站·左圈默认177站闭合（原四态缺22站，待本趟带位） | hash 55f37ead8345
+  finding-5e2c2229265ab35aa75bf5ec739e2d paired-loop | N-7 已签原圈·左圈+1/2（主包×左补照 Independent contour revisit） | hash 3b59820681cf
+  finding-ad833b127a6c21501fd9ff8fa2219a loop | N-7 原站·右圈(141,82)177站闭合（原四态缺22站，待本趟带位） | hash 50dbc8974021
+  finding-14f553315b406e942b85cd75a9554a anchor | N-7 真轴对照·hold 偏置包 (69,82) 无支持（旧流程保留缺证） | hash 66c4f4e3dff1
+  finding-2f469485b94f7a45f157723ab5c578 paired-loop | N-7 右圈-1/2固定缺陷记录（主包×右补照 Independent contour revisit） | hash ab132aeb7e14
+  finding-e0de4b41ca8b6910bbd2285c50b5ea anchor | N-7 真轴对照·reject 偏置包（错轴约90°，旧流程应拒） | hash 2a99bf866a0f
+  finding-f8fab2c945ba3831b8c04b11e6b27b anchor | N-7 真轴·独立偏置照 accept 包 (69,82) 验 5.443099°±8° | hash 87143971a917
+  finding-799ca9ab2f6390c18b75a1e5ea96ce n7-strip | N-7 本趟采用带位·左车道(64.5,47)->(78.5,117) w12 实打带 + 单袋重放复算左圈有号荷(+1 | hash e74c2dbb0456
+  finding-0c291fc2d7dcd7e453584a5951ae8d n7-receiver | N-7 本次接收·S41-S46 旋向口R/L+实总光J 真原格区间台账：接S41/S44/S46 退S42/S45 待 | hash af4121ff88a6
+
+--- replay checks ---
+OK  finding-0c291fc2d7dcd7e453584a5951ae8d n7-receiver      recorded=af4121ff88a6 current=af4121ff88a6
+OK  finding-799ca9ab2f6390c18b75a1e5ea96ce n7-strip         recorded=e74c2dbb0456 current=e74c2dbb0456
+OK  finding-14f553315b406e942b85cd75a9554a anchor           recorded=66c4f4e3dff1 current=66c4f4e3dff1
+OK  finding-2f469485b94f7a45f157723ab5c578 paired-loop      recorded=ab132aeb7e14 current=ab132aeb7e14
+OK  finding-e0de4b41ca8b6910bbd2285c50b5ea anchor           recorded=2a99bf866a0f current=2a99bf866a0f
+OK  finding-f8fab2c945ba3831b8c04b11e6b27b anchor           recorded=87143971a917 current=87143971a917
+OK  finding-3e93c5a0a6b35ec33d15266892a717 loop             recorded=55f37ead8345 current=55f37ead8345
+OK  finding-5e2c2229265ab35aa75bf5ec739e2d paired-loop      recorded=3b59820681cf current=3b59820681cf
+OK  finding-ad833b127a6c21501fd9ff8fa2219a loop             recorded=50dbc8974021 current=50dbc8974021
+
+ALL EXACT REPLAY: True
+preview server_strip_preview.png 144644 bytes
+preview server_receiver_preview.png 138798 bytes

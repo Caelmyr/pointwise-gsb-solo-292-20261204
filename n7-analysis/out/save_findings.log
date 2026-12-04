@@ -1,0 +1,61 @@
+MASTER nw-6e4273bb84f04a1a6ef91630978b
+
+=== loop-left-baseline: measure loop ===
+  loop decision: pending charge: None supported: 155 missing: 22
+  SAVED finding: finding-3e93c5a0a6b35ec33d15266892a717 replay_hash 55f37ead8345f15e
+
+=== loop-right-baseline: measure loop ===
+  loop decision: pending charge: None supported: 155 missing: 22
+  SAVED finding: finding-ad833b127a6c21501fd9ff8fa2219a replay_hash 50dbc8974021c78f
+
+=== paired-left-charge: measure paired-loop ===
+  pair decision: supported charge: 0.5 supported: 177 missing: 0 conflicts: 0
+  SAVED finding: finding-5e2c2229265ab35aa75bf5ec739e2d replay_hash 3b59820681cf7d6d
+
+=== paired-right-charge: measure paired-loop ===
+  pair decision: supported charge: -0.5 supported: 177 missing: 0 conflicts: 0
+  SAVED finding: finding-2f469485b94f7a45f157723ab5c578 replay_hash ab132aeb7e147ea8
+
+=== anchor-accept: measure anchor ===
+  anchor status: accept axis: 5.4438051 bounds: [0.0, 0.020784375547881827]
+  SAVED finding: finding-f8fab2c945ba3831b8c04b11e6b27b replay_hash 87143971a9174339
+
+=== anchor-reject: measure anchor ===
+  anchor status: reject axis: -84.5561949 bounds: [89.97921562445214, 90.0]
+  SAVED finding: finding-e0de4b41ca8b6910bbd2285c50b5ea replay_hash 2a99bf866a0ffcf1
+
+=== anchor-hold: measure anchor ===
+  anchor status: pending axis: None bounds: None
+  SAVED finding: finding-14f553315b406e942b85cd75a9554a replay_hash 66c4f4e3dff10836
+
+=== n7-strip: measure n7-strip ===
+HTTP ERROR 422 {"error":"This operation uses only the selected original.","status":422}
+
+Traceback (most recent call last):
+  File "/workspace/n7-analysis/scripts/save_findings.py", line 79, in <module>
+    m = measure(source, op, settings, related)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/n7-analysis/scripts/save_findings.py", line 44, in measure
+    r = call("POST", f"/api/captures/{source}/measure", body)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/n7-analysis/scripts/save_findings.py", line 35, in call
+    with urllib.request.urlopen(req, timeout=300) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/urllib/request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/urllib/request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/urllib/request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.11/urllib/request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 422: UNPROCESSABLE ENTITY

@@ -1,0 +1,7638 @@
+{
+ "mission": "N-7 one-strip legal placement and strip-restricted signed-charge replay",
+ "work_card": "data/n7-strip-inputs/工卡.md",
+ "input_directory": "/workspace/data/n7-strip-inputs",
+ "provenance": {
+  "master_zip": {
+   "file": "n7-crossed-native.zip",
+   "sha256": "6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2",
+   "receipt_sha256": "6e4273bb84f04a1a6ef91630978bc7296004b61bb524fca4bfbdabfd0e9bc5c2",
+   "matches": true
+  },
+  "gate_zip_sha256": "b52e5dbf73860d13da8e1c3009acd004bb844b2d1528eca9fb662a0ba210b7bc",
+  "gate_receipt_format": "n7-one-strip-holder-proof-v1",
+  "history_replay_bag": {
+   "file": "n7-one-window-left-charge.zip",
+   "sha256": "34924f53085add80b493edf4dd59444bf97395a3edbb961aba1637bd4fed79dc",
+   "receipt_sha256": null,
+   "matches": true
+  }
+ },
+ "rules": {
+  "gate_rows_y": [
+   47,
+   117
+  ],
+  "width_limits_px": [
+   8.0,
+   27.0
+  ],
+  "slope_limit_abs_dx_dy": 0.26,
+  "repeat_x_shift_limit_px": 0.25,
+  "station_count": 177,
+  "ring_radius_px": 22,
+  "contour_convention": "app circle: station 0 at leftmost, angle increases CCW in material plane",
+  "single_history_bag_only": true,
+  "no_segment_splitting": true
+ },
+ "adopted_strip": {
+  "lane": "left",
+  "target_ring_center_xy": [
+   49,
+   82
+  ],
+  "upper_gate_y": 47,
+  "lower_gate_y": 117,
+  "upper_real_open_run_xy": [
+   56,
+   73
+  ],
+  "lower_real_open_run_xy": [
+   69,
+   88
+  ],
+  "upper_center_x": 64.5,
+  "lower_center_x": 78.5,
+  "width_px": 12.0,
+  "slope_abs_dx_dy": 0.2,
+  "slope_ok": true,
+  "width_ok": true,
+  "upper_gate_check": {
+   "center_x": 64.5,
+   "width_px": 12.0,
+   "reach_half_width_plus_shift": 6.25,
+   "enveloped_cell_centers": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ],
+   "open_centers": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ],
+   "closed_centers": [],
+   "legal": true
+  },
+  "lower_gate_check": {
+   "center_x": 78.5,
+   "width_px": 12.0,
+   "reach_half_width_plus_shift": 6.25,
+   "enveloped_cell_centers": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "open_centers": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "closed_centers": [],
+   "legal": true
+  },
+  "legally_shootable": true,
+  "robust_promised_missing_stations": 22,
+  "missing_station_total": 22,
+  "robust_full_completion": true,
+  "tightest_promised_station": {
+   "station_index": 78,
+   "original_xy": [
+    69,
+    90
+   ],
+   "robust_margin_cells": 1.65
+  },
+  "command_note": "Shared straight band width 12 cells; centre line runs (64.5,47) -> (78.5,117); all gate cell centres in the +-0.25 drift envelope are open."
+ },
+ "strip_menu": [
+  {
+   "lane": "left",
+   "upper_run_xy": [
+    56,
+    73
+   ],
+   "lower_run_xy": [
+    69,
+    88
+   ],
+   "upper_center_x": 64.5,
+   "lower_center_x": 78.5,
+   "width_px": 8.0,
+   "slope_dx_dy": 0.2,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 21,
+   "missing_station_total": 22,
+   "robust_full_cover": false,
+   "tightest_margin_cells": -0.35
+  },
+  {
+   "lane": "left",
+   "upper_run_xy": [
+    56,
+    73
+   ],
+   "lower_run_xy": [
+    69,
+    88
+   ],
+   "upper_center_x": 64.5,
+   "lower_center_x": 78.5,
+   "width_px": 10.0,
+   "slope_dx_dy": 0.2,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 0.65
+  },
+  {
+   "lane": "left",
+   "upper_run_xy": [
+    56,
+    73
+   ],
+   "lower_run_xy": [
+    69,
+    88
+   ],
+   "upper_center_x": 64.5,
+   "lower_center_x": 78.5,
+   "width_px": 12.0,
+   "slope_dx_dy": 0.2,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 1.65
+  },
+  {
+   "lane": "left",
+   "upper_run_xy": [
+    56,
+    73
+   ],
+   "lower_run_xy": [
+    69,
+    88
+   ],
+   "upper_center_x": 64.5,
+   "lower_center_x": 78.5,
+   "width_px": 15.0,
+   "slope_dx_dy": 0.2,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 3.15
+  },
+  {
+   "lane": "left",
+   "upper_run_xy": [
+    56,
+    73
+   ],
+   "lower_run_xy": [
+    69,
+    88
+   ],
+   "upper_center_x": 64.5,
+   "lower_center_x": 78.5,
+   "width_px": 18.0,
+   "slope_dx_dy": 0.2,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 4.65
+  },
+  {
+   "lane": "right",
+   "upper_run_xy": [
+    160,
+    177
+   ],
+   "lower_run_xy": [
+    150,
+    166
+   ],
+   "upper_center_x": 168.5,
+   "lower_center_x": 158.0,
+   "width_px": 8.0,
+   "slope_dx_dy": 0.15,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 0.3
+  },
+  {
+   "lane": "right",
+   "upper_run_xy": [
+    160,
+    177
+   ],
+   "lower_run_xy": [
+    150,
+    166
+   ],
+   "upper_center_x": 168.5,
+   "lower_center_x": 158.0,
+   "width_px": 10.0,
+   "slope_dx_dy": 0.15,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 1.3
+  },
+  {
+   "lane": "right",
+   "upper_run_xy": [
+    160,
+    177
+   ],
+   "lower_run_xy": [
+    150,
+    166
+   ],
+   "upper_center_x": 168.5,
+   "lower_center_x": 158.0,
+   "width_px": 12.0,
+   "slope_dx_dy": 0.15,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 2.3
+  },
+  {
+   "lane": "right",
+   "upper_run_xy": [
+    160,
+    177
+   ],
+   "lower_run_xy": [
+    150,
+    166
+   ],
+   "upper_center_x": 168.5,
+   "lower_center_x": 158.0,
+   "width_px": 15.0,
+   "slope_dx_dy": 0.15,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": true,
+   "gate_legal": true,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 3.8
+  },
+  {
+   "lane": "right",
+   "upper_run_xy": [
+    160,
+    177
+   ],
+   "lower_run_xy": [
+    150,
+    166
+   ],
+   "upper_center_x": 168.5,
+   "lower_center_x": 158.0,
+   "width_px": 18.0,
+   "slope_dx_dy": 0.15,
+   "slope_within_limit": true,
+   "upper_gate_legal": true,
+   "lower_gate_legal": false,
+   "gate_legal": false,
+   "robust_missing_stations_covered": 22,
+   "missing_station_total": 22,
+   "robust_full_cover": true,
+   "tightest_margin_cells": 5.3
+  }
+ ],
+ "ring_comparison": {
+  "left": {
+   "center_xy": [
+    49,
+    82
+   ],
+   "missing_station_indices": [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "missing_arc_param_angle_deg_range": [
+    -21.355932,
+    21.355932
+   ],
+   "adopted_strip_completes_robustly": true,
+   "replay_bag": "n7-one-window-left-charge.zip",
+   "strip_restricted_replay": {
+    "decision": "supported",
+    "reason": "The complete supported contour closes on the reported charge.",
+    "signed_charge": 0.5,
+    "supported_samples": 177,
+    "missing_samples": 0,
+    "possible_charge_values": [
+     0.5
+    ],
+    "supported_charge_band": [
+     0.48772621518739895,
+     0.5122737848126012
+    ],
+    "strip_overlap_samples": 21,
+    "overlap_conflicts": 0,
+    "overlap_rows": [
+     {
+      "station": 73,
+      "original_xy": [
+       68,
+       94
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10048,
+      "contradicted": false
+     },
+     {
+      "station": 74,
+      "original_xy": [
+       68,
+       93
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10047,
+      "contradicted": false
+     },
+     {
+      "station": 75,
+      "original_xy": [
+       69,
+       92
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10049,
+      "contradicted": false
+     },
+     {
+      "station": 76,
+      "original_xy": [
+       69,
+       91
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10049,
+      "contradicted": false
+     },
+     {
+      "station": 77,
+      "original_xy": [
+       69,
+       91
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10049,
+      "contradicted": false
+     },
+     {
+      "station": 100,
+      "original_xy": [
+       69,
+       73
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10037,
+      "contradicted": false
+     },
+     {
+      "station": 101,
+      "original_xy": [
+       69,
+       73
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10037,
+      "contradicted": false
+     },
+     {
+      "station": 102,
+      "original_xy": [
+       69,
+       72
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10036,
+      "contradicted": false
+     },
+     {
+      "station": 103,
+      "original_xy": [
+       68,
+       71
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10032,
+      "contradicted": false
+     },
+     {
+      "station": 104,
+      "original_xy": [
+       68,
+       70
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10032,
+      "contradicted": false
+     },
+     {
+      "station": 105,
+      "original_xy": [
+       67,
+       70
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10029,
+      "contradicted": false
+     },
+     {
+      "station": 106,
+      "original_xy": [
+       67,
+       69
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10028,
+      "contradicted": false
+     },
+     {
+      "station": 107,
+      "original_xy": [
+       66,
+       69
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10025,
+      "contradicted": false
+     },
+     {
+      "station": 108,
+      "original_xy": [
+       66,
+       68
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10025,
+      "contradicted": false
+     },
+     {
+      "station": 109,
+      "original_xy": [
+       65,
+       67
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10021,
+      "contradicted": false
+     },
+     {
+      "station": 110,
+      "original_xy": [
+       65,
+       67
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10021,
+      "contradicted": false
+     },
+     {
+      "station": 111,
+      "original_xy": [
+       64,
+       66
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10018,
+      "contradicted": false
+     },
+     {
+      "station": 112,
+      "original_xy": [
+       64,
+       66
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10018,
+      "contradicted": false
+     },
+     {
+      "station": 113,
+      "original_xy": [
+       63,
+       65
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10014,
+      "contradicted": false
+     },
+     {
+      "station": 114,
+      "original_xy": [
+       63,
+       65
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.10014,
+      "contradicted": false
+     },
+     {
+      "station": 115,
+      "original_xy": [
+       62,
+       64
+      ],
+      "optical_difference_degrees": 0.0,
+      "allowed_limit_degrees": 5.1001,
+      "contradicted": false
+     }
+    ],
+    "remaining_unsupported_stations": []
+   },
+   "archival_whole_bag_paired_loop": {
+    "operation": "paired-loop (Independent contour revisit, whole archival bag)",
+    "archive_zip": "n7-one-window-left-charge.zip",
+    "archive_sha256": "34924f53085add80b493edf4dd59444bf97395a3edbb961aba1637bd4fed79dc",
+    "decision": "supported",
+    "signed_charge": 0.5,
+    "supported_samples": 177,
+    "missing_samples": 0,
+    "overlapping_measured_samples": 58,
+    "inconsistent_original_points": [],
+    "overlap_difference_optical_degrees": {
+     "minimum": 1.0449878226463331e-18,
+     "p05": 4.61661506124535e-17,
+     "median": 7.448095580218761e-16,
+     "p95": 2.3270124144156023e-15,
+     "maximum": 2.5285109578967714e-15
+    }
+   }
+  },
+  "right": {
+   "center_xy": [
+    141,
+    82
+   ],
+   "missing_station_indices": [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "missing_station_count": 22,
+   "alternative_lane_width12_command": {
+    "lane": "right",
+    "upper_run_xy": [
+     160,
+     177
+    ],
+    "lower_run_xy": [
+     150,
+     166
+    ],
+    "upper_center_x": 168.5,
+    "lower_center_x": 158.0,
+    "width_px": 12.0,
+    "slope_dx_dy": 0.15,
+    "slope_within_limit": true,
+    "upper_gate_legal": true,
+    "lower_gate_legal": true,
+    "gate_legal": true,
+    "robust_missing_stations_covered": 22,
+    "missing_station_total": 22,
+    "robust_full_cover": true,
+    "tightest_margin_cells": 2.3
+   },
+   "alternative_lane_robust_full_completion_at_w12": true,
+   "coverage_from_the_single_adopted_strip": 0,
+   "what_it_would_miss": "The adopted strip is routed to the left lane; the right ring keeps its 22 master-missing stations (arc stations 78..99). This trip cannot sign its charge from a new strip; its only historical evidence is the old bag shot through a different gate, whose rectangle is not a legal current command and cannot be borrowed by this strip.",
+   "archival_evidence_bag": "n7-one-window-right-charge.zip",
+   "archival_whole_bag_paired_loop": {
+    "decision": "supported",
+    "signed_charge": -0.5,
+    "supported_samples": 177,
+    "missing_samples": 0,
+    "inconsistent_original_points": []
+   }
+  }
+ },
+ "station_trace": [
+  {
+   "station": 0,
+   "param_angle_ccw_deg": -180.0,
+   "drawn_xy": [
+    27.0,
+    82.0
+   ],
+   "original_xy": [
+    27,
+    82
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 5.44355616,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 1,
+   "param_angle_ccw_deg": -177.966102,
+   "drawn_xy": [
+    27.0139,
+    82.7808
+   ],
+   "original_xy": [
+    27,
+    83
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 6.7446803,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 2,
+   "param_angle_ccw_deg": -175.932203,
+   "drawn_xy": [
+    27.0554,
+    83.5606
+   ],
+   "original_xy": [
+    27,
+    84
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 8.04040796,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 3,
+   "param_angle_ccw_deg": -173.898305,
+   "drawn_xy": [
+    27.1246,
+    84.3385
+   ],
+   "original_xy": [
+    27,
+    84
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 8.04040796,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 4,
+   "param_angle_ccw_deg": -171.864407,
+   "drawn_xy": [
+    27.2214,
+    85.1134
+   ],
+   "original_xy": [
+    27,
+    85
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 9.32595556,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 5,
+   "param_angle_ccw_deg": -169.830508,
+   "drawn_xy": [
+    27.3456,
+    85.8843
+   ],
+   "original_xy": [
+    27,
+    86
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 10.59556606,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 6,
+   "param_angle_ccw_deg": -167.79661,
+   "drawn_xy": [
+    27.4971,
+    86.6504
+   ],
+   "original_xy": [
+    27,
+    87
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 11.8455553,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 7,
+   "param_angle_ccw_deg": -165.762712,
+   "drawn_xy": [
+    27.6757,
+    87.4106
+   ],
+   "original_xy": [
+    28,
+    87
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 12.13916473,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 8,
+   "param_angle_ccw_deg": -163.728814,
+   "drawn_xy": [
+    27.8812,
+    88.164
+   ],
+   "original_xy": [
+    28,
+    88
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 13.41586762,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 9,
+   "param_angle_ccw_deg": -161.694915,
+   "drawn_xy": [
+    28.1133,
+    88.9097
+   ],
+   "original_xy": [
+    28,
+    89
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 14.6605621,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 10,
+   "param_angle_ccw_deg": -159.661017,
+   "drawn_xy": [
+    28.3716,
+    89.6466
+   ],
+   "original_xy": [
+    28,
+    90
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 15.87027766,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 11,
+   "param_angle_ccw_deg": -157.627119,
+   "drawn_xy": [
+    28.656,
+    90.3739
+   ],
+   "original_xy": [
+    29,
+    90
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 16.34366725,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 12,
+   "param_angle_ccw_deg": -155.59322,
+   "drawn_xy": [
+    28.966,
+    91.0907
+   ],
+   "original_xy": [
+    29,
+    91
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 17.55679969,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 13,
+   "param_angle_ccw_deg": -153.559322,
+   "drawn_xy": [
+    29.3013,
+    91.796
+   ],
+   "original_xy": [
+    29,
+    92
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 18.72573365,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 14,
+   "param_angle_ccw_deg": -151.525424,
+   "drawn_xy": [
+    29.6614,
+    92.4889
+   ],
+   "original_xy": [
+    30,
+    92
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 19.32189915,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 15,
+   "param_angle_ccw_deg": -149.491525,
+   "drawn_xy": [
+    30.0458,
+    93.1686
+   ],
+   "original_xy": [
+    30,
+    93
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 20.47725297,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 16,
+   "param_angle_ccw_deg": -147.457627,
+   "drawn_xy": [
+    30.4541,
+    93.8343
+   ],
+   "original_xy": [
+    30,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 21.58128359,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 17,
+   "param_angle_ccw_deg": -145.423729,
+   "drawn_xy": [
+    30.8858,
+    94.4851
+   ],
+   "original_xy": [
+    31,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 22.28831507,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 18,
+   "param_angle_ccw_deg": -143.389831,
+   "drawn_xy": [
+    31.3403,
+    95.1201
+   ],
+   "original_xy": [
+    31,
+    95
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 23.36226768,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 19,
+   "param_angle_ccw_deg": -141.355932,
+   "drawn_xy": [
+    31.8171,
+    95.7386
+   ],
+   "original_xy": [
+    32,
+    96
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 25.17918846,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 20,
+   "param_angle_ccw_deg": -139.322034,
+   "drawn_xy": [
+    32.3155,
+    96.3397
+   ],
+   "original_xy": [
+    32,
+    96
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 25.17918846,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 21,
+   "param_angle_ccw_deg": -137.288136,
+   "drawn_xy": [
+    32.835,
+    96.9229
+   ],
+   "original_xy": [
+    33,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 27.0195994,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 22,
+   "param_angle_ccw_deg": -135.254237,
+   "drawn_xy": [
+    33.3748,
+    97.4872
+   ],
+   "original_xy": [
+    33,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 27.0195994,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 23,
+   "param_angle_ccw_deg": -133.220339,
+   "drawn_xy": [
+    33.9343,
+    98.032
+   ],
+   "original_xy": [
+    34,
+    98
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 28.86701991,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 24,
+   "param_angle_ccw_deg": -131.186441,
+   "drawn_xy": [
+    34.5127,
+    98.5566
+   ],
+   "original_xy": [
+    35,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 30.70677348,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 25,
+   "param_angle_ccw_deg": -129.152542,
+   "drawn_xy": [
+    35.1095,
+    99.0603
+   ],
+   "original_xy": [
+    35,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 30.70677348,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 26,
+   "param_angle_ccw_deg": -127.118644,
+   "drawn_xy": [
+    35.7237,
+    99.5425
+   ],
+   "original_xy": [
+    36,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 32.52472273,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 27,
+   "param_angle_ccw_deg": -125.084746,
+   "drawn_xy": [
+    36.3547,
+    100.0027
+   ],
+   "original_xy": [
+    36,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 32.52472273,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 28,
+   "param_angle_ccw_deg": -123.050847,
+   "drawn_xy": [
+    37.0016,
+    100.4401
+   ],
+   "original_xy": [
+    37,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 33.59764848,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 29,
+   "param_angle_ccw_deg": -121.016949,
+   "drawn_xy": [
+    37.6636,
+    100.8543
+   ],
+   "original_xy": [
+    38,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 35.40837429,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 30,
+   "param_angle_ccw_deg": -118.983051,
+   "drawn_xy": [
+    38.3399,
+    101.2448
+   ],
+   "original_xy": [
+    38,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 35.40837429,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 31,
+   "param_angle_ccw_deg": -116.949153,
+   "drawn_xy": [
+    39.0296,
+    101.611
+   ],
+   "original_xy": [
+    39,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 37.16102976,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 32,
+   "param_angle_ccw_deg": -114.915254,
+   "drawn_xy": [
+    39.7319,
+    101.9525
+   ],
+   "original_xy": [
+    40,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 38.3288295,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 33,
+   "param_angle_ccw_deg": -112.881356,
+   "drawn_xy": [
+    40.4459,
+    102.2689
+   ],
+   "original_xy": [
+    40,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 38.3288295,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 34,
+   "param_angle_ccw_deg": -110.847458,
+   "drawn_xy": [
+    41.1706,
+    102.5597
+   ],
+   "original_xy": [
+    41,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 40.01572556,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 35,
+   "param_angle_ccw_deg": -108.813559,
+   "drawn_xy": [
+    41.9052,
+    102.8246
+   ],
+   "original_xy": [
+    42,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 41.22598165,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 36,
+   "param_angle_ccw_deg": -106.779661,
+   "drawn_xy": [
+    42.6488,
+    103.0633
+   ],
+   "original_xy": [
+    43,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 42.47003819,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 37,
+   "param_angle_ccw_deg": -104.745763,
+   "drawn_xy": [
+    43.4003,
+    103.2754
+   ],
+   "original_xy": [
+    43,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 42.47003819,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 38,
+   "param_angle_ccw_deg": -102.711864,
+   "drawn_xy": [
+    44.1589,
+    103.4608
+   ],
+   "original_xy": [
+    44,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 43.74716038,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 39,
+   "param_angle_ccw_deg": -100.677966,
+   "drawn_xy": [
+    44.9236,
+    103.6191
+   ],
+   "original_xy": [
+    45,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -44.70945763,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 40,
+   "param_angle_ccw_deg": -98.644068,
+   "drawn_xy": [
+    45.6935,
+    103.7501
+   ],
+   "original_xy": [
+    46,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -43.44010675,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 41,
+   "param_angle_ccw_deg": -96.610169,
+   "drawn_xy": [
+    46.4675,
+    103.8538
+   ],
+   "original_xy": [
+    46,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -43.44010675,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 42,
+   "param_angle_ccw_deg": -94.576271,
+   "drawn_xy": [
+    47.2447,
+    103.9299
+   ],
+   "original_xy": [
+    47,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -42.15411705,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 43,
+   "param_angle_ccw_deg": -92.542373,
+   "drawn_xy": [
+    48.0241,
+    103.9783
+   ],
+   "original_xy": [
+    48,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -40.85825735,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 44,
+   "param_angle_ccw_deg": -90.508475,
+   "drawn_xy": [
+    48.8048,
+    103.9991
+   ],
+   "original_xy": [
+    49,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -39.55743018,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 45,
+   "param_angle_ccw_deg": -88.474576,
+   "drawn_xy": [
+    49.5857,
+    103.9922
+   ],
+   "original_xy": [
+    50,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -38.25600191,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 46,
+   "param_angle_ccw_deg": -86.440678,
+   "drawn_xy": [
+    50.3658,
+    103.9576
+   ],
+   "original_xy": [
+    50,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -38.25600191,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 47,
+   "param_angle_ccw_deg": -84.40678,
+   "drawn_xy": [
+    51.1442,
+    103.8953
+   ],
+   "original_xy": [
+    51,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -36.95900484,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 48,
+   "param_angle_ccw_deg": -82.372881,
+   "drawn_xy": [
+    51.92,
+    103.8054
+   ],
+   "original_xy": [
+    52,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -35.67414003,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 49,
+   "param_angle_ccw_deg": -80.338983,
+   "drawn_xy": [
+    52.692,
+    103.688
+   ],
+   "original_xy": [
+    53,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -34.40470899,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 50,
+   "param_angle_ccw_deg": -78.305085,
+   "drawn_xy": [
+    53.4594,
+    103.5433
+   ],
+   "original_xy": [
+    53,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -34.40470899,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 51,
+   "param_angle_ccw_deg": -76.271186,
+   "drawn_xy": [
+    54.2212,
+    103.3715
+   ],
+   "original_xy": [
+    54,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -32.86035902,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 52,
+   "param_angle_ccw_deg": -74.237288,
+   "drawn_xy": [
+    54.9764,
+    103.1727
+   ],
+   "original_xy": [
+    55,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -31.5843127,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 53,
+   "param_angle_ccw_deg": -72.20339,
+   "drawn_xy": [
+    55.7241,
+    102.9472
+   ],
+   "original_xy": [
+    56,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -30.33959626,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 54,
+   "param_angle_ccw_deg": -70.169492,
+   "drawn_xy": [
+    56.4633,
+    102.6954
+   ],
+   "original_xy": [
+    56,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -30.33959626,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 55,
+   "param_angle_ccw_deg": -68.135593,
+   "drawn_xy": [
+    57.193,
+    102.4175
+   ],
+   "original_xy": [
+    57,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -28.65582756,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 56,
+   "param_angle_ccw_deg": -66.101695,
+   "drawn_xy": [
+    57.9125,
+    102.1139
+   ],
+   "original_xy": [
+    58,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -27.44329952,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 57,
+   "param_angle_ccw_deg": -64.067797,
+   "drawn_xy": [
+    58.6208,
+    101.7849
+   ],
+   "original_xy": [
+    59,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -26.27448883,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 58,
+   "param_angle_ccw_deg": -62.033898,
+   "drawn_xy": [
+    59.3169,
+    101.431
+   ],
+   "original_xy": [
+    59,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -25.67778314,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 59,
+   "param_angle_ccw_deg": -60.0,
+   "drawn_xy": [
+    60.0,
+    101.0526
+   ],
+   "original_xy": [
+    60,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -24.52182543,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 60,
+   "param_angle_ccw_deg": -57.966102,
+   "drawn_xy": [
+    60.6693,
+    100.6502
+   ],
+   "original_xy": [
+    61,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -23.41973351,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 61,
+   "param_angle_ccw_deg": -55.932203,
+   "drawn_xy": [
+    61.3238,
+    100.2243
+   ],
+   "original_xy": [
+    61,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -22.71190458,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 62,
+   "param_angle_ccw_deg": -53.898305,
+   "drawn_xy": [
+    61.9628,
+    99.7754
+   ],
+   "original_xy": [
+    62,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -21.63818363,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 63,
+   "param_angle_ccw_deg": -51.864407,
+   "drawn_xy": [
+    62.5855,
+    99.3041
+   ],
+   "original_xy": [
+    63,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82100436,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 64,
+   "param_angle_ccw_deg": -49.830508,
+   "drawn_xy": [
+    63.1911,
+    98.8111
+   ],
+   "original_xy": [
+    63,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82100436,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 65,
+   "param_angle_ccw_deg": -47.79661,
+   "drawn_xy": [
+    63.7788,
+    98.2968
+   ],
+   "original_xy": [
+    64,
+    98
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -17.98067319,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 66,
+   "param_angle_ccw_deg": -45.762712,
+   "drawn_xy": [
+    64.3479,
+    97.762
+   ],
+   "original_xy": [
+    64,
+    98
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -17.98067319,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 67,
+   "param_angle_ccw_deg": -43.728814,
+   "drawn_xy": [
+    64.8976,
+    97.2074
+   ],
+   "original_xy": [
+    65,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13315053,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 68,
+   "param_angle_ccw_deg": -41.694915,
+   "drawn_xy": [
+    65.4273,
+    96.6336
+   ],
+   "original_xy": [
+    65,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13315053,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 69,
+   "param_angle_ccw_deg": -39.661017,
+   "drawn_xy": [
+    65.9363,
+    96.0414
+   ],
+   "original_xy": [
+    66,
+    96
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -14.29277327,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 70,
+   "param_angle_ccw_deg": -37.627119,
+   "drawn_xy": [
+    66.424,
+    95.4314
+   ],
+   "original_xy": [
+    66,
+    95
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -13.26013418,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 71,
+   "param_angle_ccw_deg": -35.59322,
+   "drawn_xy": [
+    66.8897,
+    94.8046
+   ],
+   "original_xy": [
+    67,
+    95
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -12.47562057,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 72,
+   "param_angle_ccw_deg": -33.559322,
+   "drawn_xy": [
+    67.3329,
+    94.1616
+   ],
+   "original_xy": [
+    67,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -11.40182563,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 73,
+   "param_angle_ccw_deg": -31.525424,
+   "drawn_xy": [
+    67.753,
+    93.5033
+   ],
+   "original_xy": [
+    68,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -10.69481855,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 74,
+   "param_angle_ccw_deg": -29.491525,
+   "drawn_xy": [
+    68.1494,
+    92.8305
+   ],
+   "original_xy": [
+    68,
+    93
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -9.59077083,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 75,
+   "param_angle_ccw_deg": -27.457627,
+   "drawn_xy": [
+    68.5217,
+    92.144
+   ],
+   "original_xy": [
+    69,
+    92
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -7.83946237,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 76,
+   "param_angle_ccw_deg": -25.423729,
+   "drawn_xy": [
+    68.8695,
+    91.4448
+   ],
+   "original_xy": [
+    69,
+    91
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -6.67026774,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 77,
+   "param_angle_ccw_deg": -23.389831,
+   "drawn_xy": [
+    69.1922,
+    90.7337
+   ],
+   "original_xy": [
+    69,
+    91
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -6.67026774,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 78,
+   "param_angle_ccw_deg": -21.355932,
+   "drawn_xy": [
+    69.4894,
+    90.0115
+   ],
+   "original_xy": [
+    69,
+    90
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -5.45754695,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 79,
+   "param_angle_ccw_deg": -19.322034,
+   "drawn_xy": [
+    69.7608,
+    89.2793
+   ],
+   "original_xy": [
+    70,
+    89
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -3.77447415,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 80,
+   "param_angle_ccw_deg": -17.288136,
+   "drawn_xy": [
+    70.0061,
+    88.5379
+   ],
+   "original_xy": [
+    70,
+    89
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -3.77447415,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 81,
+   "param_angle_ccw_deg": -15.254237,
+   "drawn_xy": [
+    70.2249,
+    87.7883
+   ],
+   "original_xy": [
+    70,
+    88
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -2.52927249,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 82,
+   "param_angle_ccw_deg": -13.220339,
+   "drawn_xy": [
+    70.417,
+    87.0313
+   ],
+   "original_xy": [
+    70,
+    87
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -1.25239521,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 83,
+   "param_angle_ccw_deg": -11.186441,
+   "drawn_xy": [
+    70.582,
+    86.268
+   ],
+   "original_xy": [
+    71,
+    86
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 0.29066902,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 84,
+   "param_angle_ccw_deg": -9.152542,
+   "drawn_xy": [
+    70.7199,
+    85.4994
+   ],
+   "original_xy": [
+    71,
+    85
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 1.56076646,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 85,
+   "param_angle_ccw_deg": -7.118644,
+   "drawn_xy": [
+    70.8304,
+    84.7263
+   ],
+   "original_xy": [
+    71,
+    85
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 1.56076646,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 86,
+   "param_angle_ccw_deg": -5.084746,
+   "drawn_xy": [
+    70.9134,
+    83.9498
+   ],
+   "original_xy": [
+    71,
+    84
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 2.84582151,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 87,
+   "param_angle_ccw_deg": -3.050847,
+   "drawn_xy": [
+    70.9688,
+    83.1709
+   ],
+   "original_xy": [
+    71,
+    83
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 4.14197376,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 88,
+   "param_angle_ccw_deg": -1.016949,
+   "drawn_xy": [
+    70.9965,
+    82.3905
+   ],
+   "original_xy": [
+    71,
+    82
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 5.44315763,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 89,
+   "param_angle_ccw_deg": 1.016949,
+   "drawn_xy": [
+    70.9965,
+    81.6095
+   ],
+   "original_xy": [
+    71,
+    82
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 5.44315763,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 90,
+   "param_angle_ccw_deg": 3.050847,
+   "drawn_xy": [
+    70.9688,
+    80.8291
+   ],
+   "original_xy": [
+    71,
+    81
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 6.74408879,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 91,
+   "param_angle_ccw_deg": 5.084746,
+   "drawn_xy": [
+    70.9134,
+    80.0502
+   ],
+   "original_xy": [
+    71,
+    80
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 8.04080364,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 92,
+   "param_angle_ccw_deg": 7.118644,
+   "drawn_xy": [
+    70.8304,
+    79.2737
+   ],
+   "original_xy": [
+    71,
+    79
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 9.3256043,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 93,
+   "param_angle_ccw_deg": 9.152542,
+   "drawn_xy": [
+    70.7199,
+    78.5006
+   ],
+   "original_xy": [
+    71,
+    79
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 9.3256043,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 94,
+   "param_angle_ccw_deg": 11.186441,
+   "drawn_xy": [
+    70.582,
+    77.732
+   ],
+   "original_xy": [
+    71,
+    78
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 10.59481735,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 95,
+   "param_angle_ccw_deg": 13.220339,
+   "drawn_xy": [
+    70.417,
+    76.9687
+   ],
+   "original_xy": [
+    70,
+    77
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 12.13985082,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 96,
+   "param_angle_ccw_deg": 15.254237,
+   "drawn_xy": [
+    70.2249,
+    76.2117
+   ],
+   "original_xy": [
+    70,
+    76
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 13.41518209,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 97,
+   "param_angle_ccw_deg": 17.288136,
+   "drawn_xy": [
+    70.0061,
+    75.4621
+   ],
+   "original_xy": [
+    70,
+    75
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 14.66120033,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 98,
+   "param_angle_ccw_deg": 19.322034,
+   "drawn_xy": [
+    69.7608,
+    74.7207
+   ],
+   "original_xy": [
+    70,
+    75
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 14.66120033,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 99,
+   "param_angle_ccw_deg": 21.355932,
+   "drawn_xy": [
+    69.4894,
+    73.9885
+   ],
+   "original_xy": [
+    69,
+    74
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 16.34347142,
+   "sensor_role": "strip replay original cell"
+  },
+  {
+   "station": 100,
+   "param_angle_ccw_deg": 23.389831,
+   "drawn_xy": [
+    69.1922,
+    73.2663
+   ],
+   "original_xy": [
+    69,
+    73
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 17.55655015,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 101,
+   "param_angle_ccw_deg": 25.423729,
+   "drawn_xy": [
+    68.8695,
+    72.5552
+   ],
+   "original_xy": [
+    69,
+    73
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 17.55655015,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 102,
+   "param_angle_ccw_deg": 27.457627,
+   "drawn_xy": [
+    68.5217,
+    71.856
+   ],
+   "original_xy": [
+    69,
+    72
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 18.72569232,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 103,
+   "param_angle_ccw_deg": 29.491525,
+   "drawn_xy": [
+    68.1494,
+    71.1695
+   ],
+   "original_xy": [
+    68,
+    71
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 20.4767505,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 104,
+   "param_angle_ccw_deg": 31.525424,
+   "drawn_xy": [
+    67.753,
+    70.4967
+   ],
+   "original_xy": [
+    68,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 21.58115957,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 105,
+   "param_angle_ccw_deg": 33.559322,
+   "drawn_xy": [
+    67.3329,
+    69.8384
+   ],
+   "original_xy": [
+    67,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 22.28815759,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 106,
+   "param_angle_ccw_deg": 35.59322,
+   "drawn_xy": [
+    66.8897,
+    69.1954
+   ],
+   "original_xy": [
+    67,
+    69
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 23.36209944,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 107,
+   "param_angle_ccw_deg": 37.627119,
+   "drawn_xy": [
+    66.424,
+    68.5686
+   ],
+   "original_xy": [
+    66,
+    69
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 24.1456467,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 108,
+   "param_angle_ccw_deg": 39.661017,
+   "drawn_xy": [
+    65.9363,
+    67.9586
+   ],
+   "original_xy": [
+    66,
+    68
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 25.17932955,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 109,
+   "param_angle_ccw_deg": 41.694915,
+   "drawn_xy": [
+    65.4273,
+    67.3664
+   ],
+   "original_xy": [
+    65,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 27.01895473,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 110,
+   "param_angle_ccw_deg": 43.728814,
+   "drawn_xy": [
+    64.8976,
+    66.7926
+   ],
+   "original_xy": [
+    65,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 27.01895473,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 111,
+   "param_angle_ccw_deg": 45.762712,
+   "drawn_xy": [
+    64.3479,
+    66.238
+   ],
+   "original_xy": [
+    64,
+    66
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 28.8667388,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 112,
+   "param_angle_ccw_deg": 47.79661,
+   "drawn_xy": [
+    63.7788,
+    65.7032
+   ],
+   "original_xy": [
+    64,
+    66
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 28.8667388,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 113,
+   "param_angle_ccw_deg": 49.830508,
+   "drawn_xy": [
+    63.1911,
+    65.1889
+   ],
+   "original_xy": [
+    63,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 30.7071582,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 114,
+   "param_angle_ccw_deg": 51.864407,
+   "drawn_xy": [
+    62.5855,
+    64.6959
+   ],
+   "original_xy": [
+    63,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 30.7071582,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 115,
+   "param_angle_ccw_deg": 53.898305,
+   "drawn_xy": [
+    61.9628,
+    64.2246
+   ],
+   "original_xy": [
+    62,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 32.52390948,
+   "sensor_role": "strip-overlap independent return"
+  },
+  {
+   "station": 116,
+   "param_angle_ccw_deg": 55.932203,
+   "drawn_xy": [
+    61.3238,
+    63.7757
+   ],
+   "original_xy": [
+    61,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 33.59814079,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 117,
+   "param_angle_ccw_deg": 57.966102,
+   "drawn_xy": [
+    60.6693,
+    63.3498
+   ],
+   "original_xy": [
+    61,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 34.30529982,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 118,
+   "param_angle_ccw_deg": 60.0,
+   "drawn_xy": [
+    60.0,
+    62.9474
+   ],
+   "original_xy": [
+    60,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 35.40864916,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 119,
+   "param_angle_ccw_deg": 62.033898,
+   "drawn_xy": [
+    59.3169,
+    62.569
+   ],
+   "original_xy": [
+    59,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 36.56423011,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 120,
+   "param_angle_ccw_deg": 64.067797,
+   "drawn_xy": [
+    58.6208,
+    62.2151
+   ],
+   "original_xy": [
+    59,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 37.16072869,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 121,
+   "param_angle_ccw_deg": 66.101695,
+   "drawn_xy": [
+    57.9125,
+    61.8861
+   ],
+   "original_xy": [
+    58,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 38.32875516,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 122,
+   "param_angle_ccw_deg": 68.135593,
+   "drawn_xy": [
+    57.193,
+    61.5825
+   ],
+   "original_xy": [
+    57,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 39.54218003,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 123,
+   "param_angle_ccw_deg": 70.169492,
+   "drawn_xy": [
+    56.4633,
+    61.3046
+   ],
+   "original_xy": [
+    56,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 41.22544419,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 124,
+   "param_angle_ccw_deg": 72.20339,
+   "drawn_xy": [
+    55.7241,
+    61.0528
+   ],
+   "original_xy": [
+    56,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 41.22544419,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 125,
+   "param_angle_ccw_deg": 74.237288,
+   "drawn_xy": [
+    54.9764,
+    60.8273
+   ],
+   "original_xy": [
+    55,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 42.47089266,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 126,
+   "param_angle_ccw_deg": 76.271186,
+   "drawn_xy": [
+    54.2212,
+    60.6285
+   ],
+   "original_xy": [
+    54,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 43.74701414,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 127,
+   "param_angle_ccw_deg": 78.305085,
+   "drawn_xy": [
+    53.4594,
+    60.4567
+   ],
+   "original_xy": [
+    53,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -44.70962734,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 128,
+   "param_angle_ccw_deg": 80.338983,
+   "drawn_xy": [
+    52.692,
+    60.312
+   ],
+   "original_xy": [
+    53,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -44.70962734,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 129,
+   "param_angle_ccw_deg": 82.372881,
+   "drawn_xy": [
+    51.92,
+    60.1946
+   ],
+   "original_xy": [
+    52,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -43.43943047,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 130,
+   "param_angle_ccw_deg": 84.40678,
+   "drawn_xy": [
+    51.1442,
+    60.1047
+   ],
+   "original_xy": [
+    51,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -42.15398486,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 131,
+   "param_angle_ccw_deg": 86.440678,
+   "drawn_xy": [
+    50.3658,
+    60.0424
+   ],
+   "original_xy": [
+    50,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -40.85769999,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 132,
+   "param_angle_ccw_deg": 88.474576,
+   "drawn_xy": [
+    49.5857,
+    60.0078
+   ],
+   "original_xy": [
+    50,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -40.85769999,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 133,
+   "param_angle_ccw_deg": 90.508475,
+   "drawn_xy": [
+    48.8048,
+    60.0009
+   ],
+   "original_xy": [
+    49,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -39.55694199,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 134,
+   "param_angle_ccw_deg": 92.542373,
+   "drawn_xy": [
+    48.0241,
+    60.0217
+   ],
+   "original_xy": [
+    48,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -38.25560569,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 135,
+   "param_angle_ccw_deg": 94.576271,
+   "drawn_xy": [
+    47.2447,
+    60.0701
+   ],
+   "original_xy": [
+    47,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -36.95978443,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 136,
+   "param_angle_ccw_deg": 96.610169,
+   "drawn_xy": [
+    46.4675,
+    60.1462
+   ],
+   "original_xy": [
+    46,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -35.67480367,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 137,
+   "param_angle_ccw_deg": 98.644068,
+   "drawn_xy": [
+    45.6935,
+    60.2499
+   ],
+   "original_xy": [
+    46,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -35.67480367,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 138,
+   "param_angle_ccw_deg": 100.677966,
+   "drawn_xy": [
+    44.9236,
+    60.3809
+   ],
+   "original_xy": [
+    45,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -34.40428595,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 139,
+   "param_angle_ccw_deg": 102.711864,
+   "drawn_xy": [
+    44.1589,
+    60.5392
+   ],
+   "original_xy": [
+    44,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -32.86062859,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 140,
+   "param_angle_ccw_deg": 104.745763,
+   "drawn_xy": [
+    43.4003,
+    60.7246
+   ],
+   "original_xy": [
+    43,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -31.58463276,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 141,
+   "param_angle_ccw_deg": 106.779661,
+   "drawn_xy": [
+    42.6488,
+    60.9367
+   ],
+   "original_xy": [
+    43,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -31.58463276,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 142,
+   "param_angle_ccw_deg": 108.813559,
+   "drawn_xy": [
+    41.9052,
+    61.1754
+   ],
+   "original_xy": [
+    42,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -30.33936034,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 143,
+   "param_angle_ccw_deg": 110.847458,
+   "drawn_xy": [
+    41.1706,
+    61.4403
+   ],
+   "original_xy": [
+    41,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -29.1297013,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 144,
+   "param_angle_ccw_deg": 112.881356,
+   "drawn_xy": [
+    40.4459,
+    61.7311
+   ],
+   "original_xy": [
+    40,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -27.44256455,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 145,
+   "param_angle_ccw_deg": 114.915254,
+   "drawn_xy": [
+    39.7319,
+    62.0475
+   ],
+   "original_xy": [
+    40,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -27.44256455,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 146,
+   "param_angle_ccw_deg": 116.949153,
+   "drawn_xy": [
+    39.0296,
+    62.389
+   ],
+   "original_xy": [
+    39,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -26.27408668,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 147,
+   "param_angle_ccw_deg": 118.983051,
+   "drawn_xy": [
+    38.3399,
+    62.7552
+   ],
+   "original_xy": [
+    38,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -24.52250843,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 148,
+   "param_angle_ccw_deg": 121.016949,
+   "drawn_xy": [
+    37.6636,
+    63.1457
+   ],
+   "original_xy": [
+    38,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -24.52250843,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 149,
+   "param_angle_ccw_deg": 123.050847,
+   "drawn_xy": [
+    37.0016,
+    63.5599
+   ],
+   "original_xy": [
+    37,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -22.71162337,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 150,
+   "param_angle_ccw_deg": 125.084746,
+   "drawn_xy": [
+    36.3547,
+    63.9973
+   ],
+   "original_xy": [
+    36,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -21.63823342,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 151,
+   "param_angle_ccw_deg": 127.118644,
+   "drawn_xy": [
+    35.7237,
+    64.4575
+   ],
+   "original_xy": [
+    36,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -21.63823342,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 152,
+   "param_angle_ccw_deg": 129.152542,
+   "drawn_xy": [
+    35.1095,
+    64.9397
+   ],
+   "original_xy": [
+    35,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82048086,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 153,
+   "param_angle_ccw_deg": 131.186441,
+   "drawn_xy": [
+    34.5127,
+    65.4434
+   ],
+   "original_xy": [
+    35,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82048086,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 154,
+   "param_angle_ccw_deg": 133.220339,
+   "drawn_xy": [
+    33.9343,
+    65.968
+   ],
+   "original_xy": [
+    34,
+    66
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -17.9805115,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 155,
+   "param_angle_ccw_deg": 135.254237,
+   "drawn_xy": [
+    33.3748,
+    66.5128
+   ],
+   "original_xy": [
+    33,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13384166,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 156,
+   "param_angle_ccw_deg": 137.288136,
+   "drawn_xy": [
+    32.835,
+    67.0771
+   ],
+   "original_xy": [
+    33,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13384166,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 157,
+   "param_angle_ccw_deg": 139.322034,
+   "drawn_xy": [
+    32.3155,
+    67.6603
+   ],
+   "original_xy": [
+    32,
+    68
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -14.29329314,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 158,
+   "param_angle_ccw_deg": 141.355932,
+   "drawn_xy": [
+    31.8171,
+    68.2614
+   ],
+   "original_xy": [
+    32,
+    68
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -14.29329314,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 159,
+   "param_angle_ccw_deg": 143.389831,
+   "drawn_xy": [
+    31.3403,
+    68.8799
+   ],
+   "original_xy": [
+    31,
+    69
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -12.4763809,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 160,
+   "param_angle_ccw_deg": 145.423729,
+   "drawn_xy": [
+    30.8858,
+    69.5149
+   ],
+   "original_xy": [
+    31,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -11.40178836,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 161,
+   "param_angle_ccw_deg": 147.457627,
+   "drawn_xy": [
+    30.4541,
+    70.1657
+   ],
+   "original_xy": [
+    30,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -10.69464875,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 162,
+   "param_angle_ccw_deg": 149.491525,
+   "drawn_xy": [
+    30.0458,
+    70.8314
+   ],
+   "original_xy": [
+    30,
+    71
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -9.59102888,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 163,
+   "param_angle_ccw_deg": 151.525424,
+   "drawn_xy": [
+    29.6614,
+    71.5111
+   ],
+   "original_xy": [
+    30,
+    72
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -8.43589964,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 164,
+   "param_angle_ccw_deg": 153.559322,
+   "drawn_xy": [
+    29.3013,
+    72.204
+   ],
+   "original_xy": [
+    29,
+    72
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -7.83992602,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 165,
+   "param_angle_ccw_deg": 155.59322,
+   "drawn_xy": [
+    28.966,
+    72.9093
+   ],
+   "original_xy": [
+    29,
+    73
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -6.6706494,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 166,
+   "param_angle_ccw_deg": 157.627119,
+   "drawn_xy": [
+    28.656,
+    73.6261
+   ],
+   "original_xy": [
+    29,
+    74
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -5.45730342,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 167,
+   "param_angle_ccw_deg": 159.661017,
+   "drawn_xy": [
+    28.3716,
+    74.3534
+   ],
+   "original_xy": [
+    28,
+    74
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -4.98376985,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 168,
+   "param_angle_ccw_deg": 161.694915,
+   "drawn_xy": [
+    28.1133,
+    75.0903
+   ],
+   "original_xy": [
+    28,
+    75
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -3.77490496,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 169,
+   "param_angle_ccw_deg": 163.728814,
+   "drawn_xy": [
+    27.8812,
+    75.836
+   ],
+   "original_xy": [
+    28,
+    76
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -2.52979362,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 170,
+   "param_angle_ccw_deg": 165.762712,
+   "drawn_xy": [
+    27.6757,
+    76.5894
+   ],
+   "original_xy": [
+    28,
+    77
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -1.25335112,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 171,
+   "param_angle_ccw_deg": 167.79661,
+   "drawn_xy": [
+    27.4971,
+    77.3496
+   ],
+   "original_xy": [
+    27,
+    77
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -0.9586073,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 172,
+   "param_angle_ccw_deg": 169.830508,
+   "drawn_xy": [
+    27.3456,
+    78.1157
+   ],
+   "original_xy": [
+    27,
+    78
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 0.29106321,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 173,
+   "param_angle_ccw_deg": 171.864407,
+   "drawn_xy": [
+    27.2214,
+    78.8866
+   ],
+   "original_xy": [
+    27,
+    79
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 1.5598844,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 174,
+   "param_angle_ccw_deg": 173.898305,
+   "drawn_xy": [
+    27.1246,
+    79.6615
+   ],
+   "original_xy": [
+    27,
+    80
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 2.84640337,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 175,
+   "param_angle_ccw_deg": 175.932203,
+   "drawn_xy": [
+    27.0554,
+    80.4394
+   ],
+   "original_xy": [
+    27,
+    80
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 2.84640337,
+   "sensor_role": "initial master observation"
+  },
+  {
+   "station": 176,
+   "param_angle_ccw_deg": 177.966102,
+   "drawn_xy": [
+    27.0139,
+    81.2192
+   ],
+   "original_xy": [
+    27,
+    81
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 4.14103462,
+   "sensor_role": "initial master observation"
+  }
+ ],
+ "samples": [
+  {
+   "station": 0,
+   "param_angle_ccw_deg": -180.0,
+   "drawn_xy": [
+    27.0,
+    82.0
+   ],
+   "original_xy": [
+    27,
+    82
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 5.44355616,
+   "sensor_role": "initial master observation",
+   "sample": 0
+  },
+  {
+   "station": 1,
+   "param_angle_ccw_deg": -177.966102,
+   "drawn_xy": [
+    27.0139,
+    82.7808
+   ],
+   "original_xy": [
+    27,
+    83
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 6.7446803,
+   "sensor_role": "initial master observation",
+   "sample": 1
+  },
+  {
+   "station": 2,
+   "param_angle_ccw_deg": -175.932203,
+   "drawn_xy": [
+    27.0554,
+    83.5606
+   ],
+   "original_xy": [
+    27,
+    84
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 8.04040796,
+   "sensor_role": "initial master observation",
+   "sample": 2
+  },
+  {
+   "station": 3,
+   "param_angle_ccw_deg": -173.898305,
+   "drawn_xy": [
+    27.1246,
+    84.3385
+   ],
+   "original_xy": [
+    27,
+    84
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 8.04040796,
+   "sensor_role": "initial master observation",
+   "sample": 3
+  },
+  {
+   "station": 4,
+   "param_angle_ccw_deg": -171.864407,
+   "drawn_xy": [
+    27.2214,
+    85.1134
+   ],
+   "original_xy": [
+    27,
+    85
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 9.32595556,
+   "sensor_role": "initial master observation",
+   "sample": 4
+  },
+  {
+   "station": 5,
+   "param_angle_ccw_deg": -169.830508,
+   "drawn_xy": [
+    27.3456,
+    85.8843
+   ],
+   "original_xy": [
+    27,
+    86
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 10.59556606,
+   "sensor_role": "initial master observation",
+   "sample": 5
+  },
+  {
+   "station": 6,
+   "param_angle_ccw_deg": -167.79661,
+   "drawn_xy": [
+    27.4971,
+    86.6504
+   ],
+   "original_xy": [
+    27,
+    87
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 11.8455553,
+   "sensor_role": "initial master observation",
+   "sample": 6
+  },
+  {
+   "station": 7,
+   "param_angle_ccw_deg": -165.762712,
+   "drawn_xy": [
+    27.6757,
+    87.4106
+   ],
+   "original_xy": [
+    28,
+    87
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 12.13916473,
+   "sensor_role": "initial master observation",
+   "sample": 7
+  },
+  {
+   "station": 8,
+   "param_angle_ccw_deg": -163.728814,
+   "drawn_xy": [
+    27.8812,
+    88.164
+   ],
+   "original_xy": [
+    28,
+    88
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 13.41586762,
+   "sensor_role": "initial master observation",
+   "sample": 8
+  },
+  {
+   "station": 9,
+   "param_angle_ccw_deg": -161.694915,
+   "drawn_xy": [
+    28.1133,
+    88.9097
+   ],
+   "original_xy": [
+    28,
+    89
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 14.6605621,
+   "sensor_role": "initial master observation",
+   "sample": 9
+  },
+  {
+   "station": 10,
+   "param_angle_ccw_deg": -159.661017,
+   "drawn_xy": [
+    28.3716,
+    89.6466
+   ],
+   "original_xy": [
+    28,
+    90
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 15.87027766,
+   "sensor_role": "initial master observation",
+   "sample": 10
+  },
+  {
+   "station": 11,
+   "param_angle_ccw_deg": -157.627119,
+   "drawn_xy": [
+    28.656,
+    90.3739
+   ],
+   "original_xy": [
+    29,
+    90
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 16.34366725,
+   "sensor_role": "initial master observation",
+   "sample": 11
+  },
+  {
+   "station": 12,
+   "param_angle_ccw_deg": -155.59322,
+   "drawn_xy": [
+    28.966,
+    91.0907
+   ],
+   "original_xy": [
+    29,
+    91
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 17.55679969,
+   "sensor_role": "initial master observation",
+   "sample": 12
+  },
+  {
+   "station": 13,
+   "param_angle_ccw_deg": -153.559322,
+   "drawn_xy": [
+    29.3013,
+    91.796
+   ],
+   "original_xy": [
+    29,
+    92
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 18.72573365,
+   "sensor_role": "initial master observation",
+   "sample": 13
+  },
+  {
+   "station": 14,
+   "param_angle_ccw_deg": -151.525424,
+   "drawn_xy": [
+    29.6614,
+    92.4889
+   ],
+   "original_xy": [
+    30,
+    92
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 19.32189915,
+   "sensor_role": "initial master observation",
+   "sample": 14
+  },
+  {
+   "station": 15,
+   "param_angle_ccw_deg": -149.491525,
+   "drawn_xy": [
+    30.0458,
+    93.1686
+   ],
+   "original_xy": [
+    30,
+    93
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 20.47725297,
+   "sensor_role": "initial master observation",
+   "sample": 15
+  },
+  {
+   "station": 16,
+   "param_angle_ccw_deg": -147.457627,
+   "drawn_xy": [
+    30.4541,
+    93.8343
+   ],
+   "original_xy": [
+    30,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 21.58128359,
+   "sensor_role": "initial master observation",
+   "sample": 16
+  },
+  {
+   "station": 17,
+   "param_angle_ccw_deg": -145.423729,
+   "drawn_xy": [
+    30.8858,
+    94.4851
+   ],
+   "original_xy": [
+    31,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 22.28831507,
+   "sensor_role": "initial master observation",
+   "sample": 17
+  },
+  {
+   "station": 18,
+   "param_angle_ccw_deg": -143.389831,
+   "drawn_xy": [
+    31.3403,
+    95.1201
+   ],
+   "original_xy": [
+    31,
+    95
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 23.36226768,
+   "sensor_role": "initial master observation",
+   "sample": 18
+  },
+  {
+   "station": 19,
+   "param_angle_ccw_deg": -141.355932,
+   "drawn_xy": [
+    31.8171,
+    95.7386
+   ],
+   "original_xy": [
+    32,
+    96
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 25.17918846,
+   "sensor_role": "initial master observation",
+   "sample": 19
+  },
+  {
+   "station": 20,
+   "param_angle_ccw_deg": -139.322034,
+   "drawn_xy": [
+    32.3155,
+    96.3397
+   ],
+   "original_xy": [
+    32,
+    96
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 25.17918846,
+   "sensor_role": "initial master observation",
+   "sample": 20
+  },
+  {
+   "station": 21,
+   "param_angle_ccw_deg": -137.288136,
+   "drawn_xy": [
+    32.835,
+    96.9229
+   ],
+   "original_xy": [
+    33,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 27.0195994,
+   "sensor_role": "initial master observation",
+   "sample": 21
+  },
+  {
+   "station": 22,
+   "param_angle_ccw_deg": -135.254237,
+   "drawn_xy": [
+    33.3748,
+    97.4872
+   ],
+   "original_xy": [
+    33,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 27.0195994,
+   "sensor_role": "initial master observation",
+   "sample": 22
+  },
+  {
+   "station": 23,
+   "param_angle_ccw_deg": -133.220339,
+   "drawn_xy": [
+    33.9343,
+    98.032
+   ],
+   "original_xy": [
+    34,
+    98
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 28.86701991,
+   "sensor_role": "initial master observation",
+   "sample": 23
+  },
+  {
+   "station": 24,
+   "param_angle_ccw_deg": -131.186441,
+   "drawn_xy": [
+    34.5127,
+    98.5566
+   ],
+   "original_xy": [
+    35,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 30.70677348,
+   "sensor_role": "initial master observation",
+   "sample": 24
+  },
+  {
+   "station": 25,
+   "param_angle_ccw_deg": -129.152542,
+   "drawn_xy": [
+    35.1095,
+    99.0603
+   ],
+   "original_xy": [
+    35,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 30.70677348,
+   "sensor_role": "initial master observation",
+   "sample": 25
+  },
+  {
+   "station": 26,
+   "param_angle_ccw_deg": -127.118644,
+   "drawn_xy": [
+    35.7237,
+    99.5425
+   ],
+   "original_xy": [
+    36,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 32.52472273,
+   "sensor_role": "initial master observation",
+   "sample": 26
+  },
+  {
+   "station": 27,
+   "param_angle_ccw_deg": -125.084746,
+   "drawn_xy": [
+    36.3547,
+    100.0027
+   ],
+   "original_xy": [
+    36,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 32.52472273,
+   "sensor_role": "initial master observation",
+   "sample": 27
+  },
+  {
+   "station": 28,
+   "param_angle_ccw_deg": -123.050847,
+   "drawn_xy": [
+    37.0016,
+    100.4401
+   ],
+   "original_xy": [
+    37,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 33.59764848,
+   "sensor_role": "initial master observation",
+   "sample": 28
+  },
+  {
+   "station": 29,
+   "param_angle_ccw_deg": -121.016949,
+   "drawn_xy": [
+    37.6636,
+    100.8543
+   ],
+   "original_xy": [
+    38,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 35.40837429,
+   "sensor_role": "initial master observation",
+   "sample": 29
+  },
+  {
+   "station": 30,
+   "param_angle_ccw_deg": -118.983051,
+   "drawn_xy": [
+    38.3399,
+    101.2448
+   ],
+   "original_xy": [
+    38,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 35.40837429,
+   "sensor_role": "initial master observation",
+   "sample": 30
+  },
+  {
+   "station": 31,
+   "param_angle_ccw_deg": -116.949153,
+   "drawn_xy": [
+    39.0296,
+    101.611
+   ],
+   "original_xy": [
+    39,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 37.16102976,
+   "sensor_role": "initial master observation",
+   "sample": 31
+  },
+  {
+   "station": 32,
+   "param_angle_ccw_deg": -114.915254,
+   "drawn_xy": [
+    39.7319,
+    101.9525
+   ],
+   "original_xy": [
+    40,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 38.3288295,
+   "sensor_role": "initial master observation",
+   "sample": 32
+  },
+  {
+   "station": 33,
+   "param_angle_ccw_deg": -112.881356,
+   "drawn_xy": [
+    40.4459,
+    102.2689
+   ],
+   "original_xy": [
+    40,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 38.3288295,
+   "sensor_role": "initial master observation",
+   "sample": 33
+  },
+  {
+   "station": 34,
+   "param_angle_ccw_deg": -110.847458,
+   "drawn_xy": [
+    41.1706,
+    102.5597
+   ],
+   "original_xy": [
+    41,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 40.01572556,
+   "sensor_role": "initial master observation",
+   "sample": 34
+  },
+  {
+   "station": 35,
+   "param_angle_ccw_deg": -108.813559,
+   "drawn_xy": [
+    41.9052,
+    102.8246
+   ],
+   "original_xy": [
+    42,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 41.22598165,
+   "sensor_role": "initial master observation",
+   "sample": 35
+  },
+  {
+   "station": 36,
+   "param_angle_ccw_deg": -106.779661,
+   "drawn_xy": [
+    42.6488,
+    103.0633
+   ],
+   "original_xy": [
+    43,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 42.47003819,
+   "sensor_role": "initial master observation",
+   "sample": 36
+  },
+  {
+   "station": 37,
+   "param_angle_ccw_deg": -104.745763,
+   "drawn_xy": [
+    43.4003,
+    103.2754
+   ],
+   "original_xy": [
+    43,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 42.47003819,
+   "sensor_role": "initial master observation",
+   "sample": 37
+  },
+  {
+   "station": 38,
+   "param_angle_ccw_deg": -102.711864,
+   "drawn_xy": [
+    44.1589,
+    103.4608
+   ],
+   "original_xy": [
+    44,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 43.74716038,
+   "sensor_role": "initial master observation",
+   "sample": 38
+  },
+  {
+   "station": 39,
+   "param_angle_ccw_deg": -100.677966,
+   "drawn_xy": [
+    44.9236,
+    103.6191
+   ],
+   "original_xy": [
+    45,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -44.70945763,
+   "sensor_role": "initial master observation",
+   "sample": 39
+  },
+  {
+   "station": 40,
+   "param_angle_ccw_deg": -98.644068,
+   "drawn_xy": [
+    45.6935,
+    103.7501
+   ],
+   "original_xy": [
+    46,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -43.44010675,
+   "sensor_role": "initial master observation",
+   "sample": 40
+  },
+  {
+   "station": 41,
+   "param_angle_ccw_deg": -96.610169,
+   "drawn_xy": [
+    46.4675,
+    103.8538
+   ],
+   "original_xy": [
+    46,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -43.44010675,
+   "sensor_role": "initial master observation",
+   "sample": 41
+  },
+  {
+   "station": 42,
+   "param_angle_ccw_deg": -94.576271,
+   "drawn_xy": [
+    47.2447,
+    103.9299
+   ],
+   "original_xy": [
+    47,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -42.15411705,
+   "sensor_role": "initial master observation",
+   "sample": 42
+  },
+  {
+   "station": 43,
+   "param_angle_ccw_deg": -92.542373,
+   "drawn_xy": [
+    48.0241,
+    103.9783
+   ],
+   "original_xy": [
+    48,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -40.85825735,
+   "sensor_role": "initial master observation",
+   "sample": 43
+  },
+  {
+   "station": 44,
+   "param_angle_ccw_deg": -90.508475,
+   "drawn_xy": [
+    48.8048,
+    103.9991
+   ],
+   "original_xy": [
+    49,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -39.55743018,
+   "sensor_role": "initial master observation",
+   "sample": 44
+  },
+  {
+   "station": 45,
+   "param_angle_ccw_deg": -88.474576,
+   "drawn_xy": [
+    49.5857,
+    103.9922
+   ],
+   "original_xy": [
+    50,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -38.25600191,
+   "sensor_role": "initial master observation",
+   "sample": 45
+  },
+  {
+   "station": 46,
+   "param_angle_ccw_deg": -86.440678,
+   "drawn_xy": [
+    50.3658,
+    103.9576
+   ],
+   "original_xy": [
+    50,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -38.25600191,
+   "sensor_role": "initial master observation",
+   "sample": 46
+  },
+  {
+   "station": 47,
+   "param_angle_ccw_deg": -84.40678,
+   "drawn_xy": [
+    51.1442,
+    103.8953
+   ],
+   "original_xy": [
+    51,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -36.95900484,
+   "sensor_role": "initial master observation",
+   "sample": 47
+  },
+  {
+   "station": 48,
+   "param_angle_ccw_deg": -82.372881,
+   "drawn_xy": [
+    51.92,
+    103.8054
+   ],
+   "original_xy": [
+    52,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -35.67414003,
+   "sensor_role": "initial master observation",
+   "sample": 48
+  },
+  {
+   "station": 49,
+   "param_angle_ccw_deg": -80.338983,
+   "drawn_xy": [
+    52.692,
+    103.688
+   ],
+   "original_xy": [
+    53,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -34.40470899,
+   "sensor_role": "initial master observation",
+   "sample": 49
+  },
+  {
+   "station": 50,
+   "param_angle_ccw_deg": -78.305085,
+   "drawn_xy": [
+    53.4594,
+    103.5433
+   ],
+   "original_xy": [
+    53,
+    104
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -34.40470899,
+   "sensor_role": "initial master observation",
+   "sample": 50
+  },
+  {
+   "station": 51,
+   "param_angle_ccw_deg": -76.271186,
+   "drawn_xy": [
+    54.2212,
+    103.3715
+   ],
+   "original_xy": [
+    54,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -32.86035902,
+   "sensor_role": "initial master observation",
+   "sample": 51
+  },
+  {
+   "station": 52,
+   "param_angle_ccw_deg": -74.237288,
+   "drawn_xy": [
+    54.9764,
+    103.1727
+   ],
+   "original_xy": [
+    55,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -31.5843127,
+   "sensor_role": "initial master observation",
+   "sample": 52
+  },
+  {
+   "station": 53,
+   "param_angle_ccw_deg": -72.20339,
+   "drawn_xy": [
+    55.7241,
+    102.9472
+   ],
+   "original_xy": [
+    56,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -30.33959626,
+   "sensor_role": "initial master observation",
+   "sample": 53
+  },
+  {
+   "station": 54,
+   "param_angle_ccw_deg": -70.169492,
+   "drawn_xy": [
+    56.4633,
+    102.6954
+   ],
+   "original_xy": [
+    56,
+    103
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -30.33959626,
+   "sensor_role": "initial master observation",
+   "sample": 54
+  },
+  {
+   "station": 55,
+   "param_angle_ccw_deg": -68.135593,
+   "drawn_xy": [
+    57.193,
+    102.4175
+   ],
+   "original_xy": [
+    57,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -28.65582756,
+   "sensor_role": "initial master observation",
+   "sample": 55
+  },
+  {
+   "station": 56,
+   "param_angle_ccw_deg": -66.101695,
+   "drawn_xy": [
+    57.9125,
+    102.1139
+   ],
+   "original_xy": [
+    58,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -27.44329952,
+   "sensor_role": "initial master observation",
+   "sample": 56
+  },
+  {
+   "station": 57,
+   "param_angle_ccw_deg": -64.067797,
+   "drawn_xy": [
+    58.6208,
+    101.7849
+   ],
+   "original_xy": [
+    59,
+    102
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -26.27448883,
+   "sensor_role": "initial master observation",
+   "sample": 57
+  },
+  {
+   "station": 58,
+   "param_angle_ccw_deg": -62.033898,
+   "drawn_xy": [
+    59.3169,
+    101.431
+   ],
+   "original_xy": [
+    59,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -25.67778314,
+   "sensor_role": "initial master observation",
+   "sample": 58
+  },
+  {
+   "station": 59,
+   "param_angle_ccw_deg": -60.0,
+   "drawn_xy": [
+    60.0,
+    101.0526
+   ],
+   "original_xy": [
+    60,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -24.52182543,
+   "sensor_role": "initial master observation",
+   "sample": 59
+  },
+  {
+   "station": 60,
+   "param_angle_ccw_deg": -57.966102,
+   "drawn_xy": [
+    60.6693,
+    100.6502
+   ],
+   "original_xy": [
+    61,
+    101
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -23.41973351,
+   "sensor_role": "initial master observation",
+   "sample": 60
+  },
+  {
+   "station": 61,
+   "param_angle_ccw_deg": -55.932203,
+   "drawn_xy": [
+    61.3238,
+    100.2243
+   ],
+   "original_xy": [
+    61,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -22.71190458,
+   "sensor_role": "initial master observation",
+   "sample": 61
+  },
+  {
+   "station": 62,
+   "param_angle_ccw_deg": -53.898305,
+   "drawn_xy": [
+    61.9628,
+    99.7754
+   ],
+   "original_xy": [
+    62,
+    100
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -21.63818363,
+   "sensor_role": "initial master observation",
+   "sample": 62
+  },
+  {
+   "station": 63,
+   "param_angle_ccw_deg": -51.864407,
+   "drawn_xy": [
+    62.5855,
+    99.3041
+   ],
+   "original_xy": [
+    63,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82100436,
+   "sensor_role": "initial master observation",
+   "sample": 63
+  },
+  {
+   "station": 64,
+   "param_angle_ccw_deg": -49.830508,
+   "drawn_xy": [
+    63.1911,
+    98.8111
+   ],
+   "original_xy": [
+    63,
+    99
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82100436,
+   "sensor_role": "initial master observation",
+   "sample": 64
+  },
+  {
+   "station": 65,
+   "param_angle_ccw_deg": -47.79661,
+   "drawn_xy": [
+    63.7788,
+    98.2968
+   ],
+   "original_xy": [
+    64,
+    98
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -17.98067319,
+   "sensor_role": "initial master observation",
+   "sample": 65
+  },
+  {
+   "station": 66,
+   "param_angle_ccw_deg": -45.762712,
+   "drawn_xy": [
+    64.3479,
+    97.762
+   ],
+   "original_xy": [
+    64,
+    98
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -17.98067319,
+   "sensor_role": "initial master observation",
+   "sample": 66
+  },
+  {
+   "station": 67,
+   "param_angle_ccw_deg": -43.728814,
+   "drawn_xy": [
+    64.8976,
+    97.2074
+   ],
+   "original_xy": [
+    65,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13315053,
+   "sensor_role": "initial master observation",
+   "sample": 67
+  },
+  {
+   "station": 68,
+   "param_angle_ccw_deg": -41.694915,
+   "drawn_xy": [
+    65.4273,
+    96.6336
+   ],
+   "original_xy": [
+    65,
+    97
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13315053,
+   "sensor_role": "initial master observation",
+   "sample": 68
+  },
+  {
+   "station": 69,
+   "param_angle_ccw_deg": -39.661017,
+   "drawn_xy": [
+    65.9363,
+    96.0414
+   ],
+   "original_xy": [
+    66,
+    96
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -14.29277327,
+   "sensor_role": "initial master observation",
+   "sample": 69
+  },
+  {
+   "station": 70,
+   "param_angle_ccw_deg": -37.627119,
+   "drawn_xy": [
+    66.424,
+    95.4314
+   ],
+   "original_xy": [
+    66,
+    95
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -13.26013418,
+   "sensor_role": "initial master observation",
+   "sample": 70
+  },
+  {
+   "station": 71,
+   "param_angle_ccw_deg": -35.59322,
+   "drawn_xy": [
+    66.8897,
+    94.8046
+   ],
+   "original_xy": [
+    67,
+    95
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -12.47562057,
+   "sensor_role": "initial master observation",
+   "sample": 71
+  },
+  {
+   "station": 72,
+   "param_angle_ccw_deg": -33.559322,
+   "drawn_xy": [
+    67.3329,
+    94.1616
+   ],
+   "original_xy": [
+    67,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -11.40182563,
+   "sensor_role": "initial master observation",
+   "sample": 72
+  },
+  {
+   "station": 73,
+   "param_angle_ccw_deg": -31.525424,
+   "drawn_xy": [
+    67.753,
+    93.5033
+   ],
+   "original_xy": [
+    68,
+    94
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -10.69481855,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 73
+  },
+  {
+   "station": 74,
+   "param_angle_ccw_deg": -29.491525,
+   "drawn_xy": [
+    68.1494,
+    92.8305
+   ],
+   "original_xy": [
+    68,
+    93
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -9.59077083,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 74
+  },
+  {
+   "station": 75,
+   "param_angle_ccw_deg": -27.457627,
+   "drawn_xy": [
+    68.5217,
+    92.144
+   ],
+   "original_xy": [
+    69,
+    92
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -7.83946237,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 75
+  },
+  {
+   "station": 76,
+   "param_angle_ccw_deg": -25.423729,
+   "drawn_xy": [
+    68.8695,
+    91.4448
+   ],
+   "original_xy": [
+    69,
+    91
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -6.67026774,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 76
+  },
+  {
+   "station": 77,
+   "param_angle_ccw_deg": -23.389831,
+   "drawn_xy": [
+    69.1922,
+    90.7337
+   ],
+   "original_xy": [
+    69,
+    91
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -6.67026774,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 77
+  },
+  {
+   "station": 78,
+   "param_angle_ccw_deg": -21.355932,
+   "drawn_xy": [
+    69.4894,
+    90.0115
+   ],
+   "original_xy": [
+    69,
+    90
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -5.45754695,
+   "sensor_role": "strip replay original cell",
+   "sample": 78
+  },
+  {
+   "station": 79,
+   "param_angle_ccw_deg": -19.322034,
+   "drawn_xy": [
+    69.7608,
+    89.2793
+   ],
+   "original_xy": [
+    70,
+    89
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -3.77447415,
+   "sensor_role": "strip replay original cell",
+   "sample": 79
+  },
+  {
+   "station": 80,
+   "param_angle_ccw_deg": -17.288136,
+   "drawn_xy": [
+    70.0061,
+    88.5379
+   ],
+   "original_xy": [
+    70,
+    89
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -3.77447415,
+   "sensor_role": "strip replay original cell",
+   "sample": 80
+  },
+  {
+   "station": 81,
+   "param_angle_ccw_deg": -15.254237,
+   "drawn_xy": [
+    70.2249,
+    87.7883
+   ],
+   "original_xy": [
+    70,
+    88
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -2.52927249,
+   "sensor_role": "strip replay original cell",
+   "sample": 81
+  },
+  {
+   "station": 82,
+   "param_angle_ccw_deg": -13.220339,
+   "drawn_xy": [
+    70.417,
+    87.0313
+   ],
+   "original_xy": [
+    70,
+    87
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": -1.25239521,
+   "sensor_role": "strip replay original cell",
+   "sample": 82
+  },
+  {
+   "station": 83,
+   "param_angle_ccw_deg": -11.186441,
+   "drawn_xy": [
+    70.582,
+    86.268
+   ],
+   "original_xy": [
+    71,
+    86
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 0.29066902,
+   "sensor_role": "strip replay original cell",
+   "sample": 83
+  },
+  {
+   "station": 84,
+   "param_angle_ccw_deg": -9.152542,
+   "drawn_xy": [
+    70.7199,
+    85.4994
+   ],
+   "original_xy": [
+    71,
+    85
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 1.56076646,
+   "sensor_role": "strip replay original cell",
+   "sample": 84
+  },
+  {
+   "station": 85,
+   "param_angle_ccw_deg": -7.118644,
+   "drawn_xy": [
+    70.8304,
+    84.7263
+   ],
+   "original_xy": [
+    71,
+    85
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 1.56076646,
+   "sensor_role": "strip replay original cell",
+   "sample": 85
+  },
+  {
+   "station": 86,
+   "param_angle_ccw_deg": -5.084746,
+   "drawn_xy": [
+    70.9134,
+    83.9498
+   ],
+   "original_xy": [
+    71,
+    84
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 2.84582151,
+   "sensor_role": "strip replay original cell",
+   "sample": 86
+  },
+  {
+   "station": 87,
+   "param_angle_ccw_deg": -3.050847,
+   "drawn_xy": [
+    70.9688,
+    83.1709
+   ],
+   "original_xy": [
+    71,
+    83
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 4.14197376,
+   "sensor_role": "strip replay original cell",
+   "sample": 87
+  },
+  {
+   "station": 88,
+   "param_angle_ccw_deg": -1.016949,
+   "drawn_xy": [
+    70.9965,
+    82.3905
+   ],
+   "original_xy": [
+    71,
+    82
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 5.44315763,
+   "sensor_role": "strip replay original cell",
+   "sample": 88
+  },
+  {
+   "station": 89,
+   "param_angle_ccw_deg": 1.016949,
+   "drawn_xy": [
+    70.9965,
+    81.6095
+   ],
+   "original_xy": [
+    71,
+    82
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 5.44315763,
+   "sensor_role": "strip replay original cell",
+   "sample": 89
+  },
+  {
+   "station": 90,
+   "param_angle_ccw_deg": 3.050847,
+   "drawn_xy": [
+    70.9688,
+    80.8291
+   ],
+   "original_xy": [
+    71,
+    81
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 6.74408879,
+   "sensor_role": "strip replay original cell",
+   "sample": 90
+  },
+  {
+   "station": 91,
+   "param_angle_ccw_deg": 5.084746,
+   "drawn_xy": [
+    70.9134,
+    80.0502
+   ],
+   "original_xy": [
+    71,
+    80
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 8.04080364,
+   "sensor_role": "strip replay original cell",
+   "sample": 91
+  },
+  {
+   "station": 92,
+   "param_angle_ccw_deg": 7.118644,
+   "drawn_xy": [
+    70.8304,
+    79.2737
+   ],
+   "original_xy": [
+    71,
+    79
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 9.3256043,
+   "sensor_role": "strip replay original cell",
+   "sample": 92
+  },
+  {
+   "station": 93,
+   "param_angle_ccw_deg": 9.152542,
+   "drawn_xy": [
+    70.7199,
+    78.5006
+   ],
+   "original_xy": [
+    71,
+    79
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 9.3256043,
+   "sensor_role": "strip replay original cell",
+   "sample": 93
+  },
+  {
+   "station": 94,
+   "param_angle_ccw_deg": 11.186441,
+   "drawn_xy": [
+    70.582,
+    77.732
+   ],
+   "original_xy": [
+    71,
+    78
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 10.59481735,
+   "sensor_role": "strip replay original cell",
+   "sample": 94
+  },
+  {
+   "station": 95,
+   "param_angle_ccw_deg": 13.220339,
+   "drawn_xy": [
+    70.417,
+    76.9687
+   ],
+   "original_xy": [
+    70,
+    77
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 12.13985082,
+   "sensor_role": "strip replay original cell",
+   "sample": 95
+  },
+  {
+   "station": 96,
+   "param_angle_ccw_deg": 15.254237,
+   "drawn_xy": [
+    70.2249,
+    76.2117
+   ],
+   "original_xy": [
+    70,
+    76
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 13.41518209,
+   "sensor_role": "strip replay original cell",
+   "sample": 96
+  },
+  {
+   "station": 97,
+   "param_angle_ccw_deg": 17.288136,
+   "drawn_xy": [
+    70.0061,
+    75.4621
+   ],
+   "original_xy": [
+    70,
+    75
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 14.66120033,
+   "sensor_role": "strip replay original cell",
+   "sample": 97
+  },
+  {
+   "station": 98,
+   "param_angle_ccw_deg": 19.322034,
+   "drawn_xy": [
+    69.7608,
+    74.7207
+   ],
+   "original_xy": [
+    70,
+    75
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 14.66120033,
+   "sensor_role": "strip replay original cell",
+   "sample": 98
+  },
+  {
+   "station": 99,
+   "param_angle_ccw_deg": 21.355932,
+   "drawn_xy": [
+    69.4894,
+    73.9885
+   ],
+   "original_xy": [
+    69,
+    74
+   ],
+   "master_supported": false,
+   "master_status_code": 1,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 16.34347142,
+   "sensor_role": "strip replay original cell",
+   "sample": 99
+  },
+  {
+   "station": 100,
+   "param_angle_ccw_deg": 23.389831,
+   "drawn_xy": [
+    69.1922,
+    73.2663
+   ],
+   "original_xy": [
+    69,
+    73
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 17.55655015,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 100
+  },
+  {
+   "station": 101,
+   "param_angle_ccw_deg": 25.423729,
+   "drawn_xy": [
+    68.8695,
+    72.5552
+   ],
+   "original_xy": [
+    69,
+    73
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 17.55655015,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 101
+  },
+  {
+   "station": 102,
+   "param_angle_ccw_deg": 27.457627,
+   "drawn_xy": [
+    68.5217,
+    71.856
+   ],
+   "original_xy": [
+    69,
+    72
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 18.72569232,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 102
+  },
+  {
+   "station": 103,
+   "param_angle_ccw_deg": 29.491525,
+   "drawn_xy": [
+    68.1494,
+    71.1695
+   ],
+   "original_xy": [
+    68,
+    71
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 20.4767505,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 103
+  },
+  {
+   "station": 104,
+   "param_angle_ccw_deg": 31.525424,
+   "drawn_xy": [
+    67.753,
+    70.4967
+   ],
+   "original_xy": [
+    68,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 21.58115957,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 104
+  },
+  {
+   "station": 105,
+   "param_angle_ccw_deg": 33.559322,
+   "drawn_xy": [
+    67.3329,
+    69.8384
+   ],
+   "original_xy": [
+    67,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 22.28815759,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 105
+  },
+  {
+   "station": 106,
+   "param_angle_ccw_deg": 35.59322,
+   "drawn_xy": [
+    66.8897,
+    69.1954
+   ],
+   "original_xy": [
+    67,
+    69
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 23.36209944,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 106
+  },
+  {
+   "station": 107,
+   "param_angle_ccw_deg": 37.627119,
+   "drawn_xy": [
+    66.424,
+    68.5686
+   ],
+   "original_xy": [
+    66,
+    69
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 24.1456467,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 107
+  },
+  {
+   "station": 108,
+   "param_angle_ccw_deg": 39.661017,
+   "drawn_xy": [
+    65.9363,
+    67.9586
+   ],
+   "original_xy": [
+    66,
+    68
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 25.17932955,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 108
+  },
+  {
+   "station": 109,
+   "param_angle_ccw_deg": 41.694915,
+   "drawn_xy": [
+    65.4273,
+    67.3664
+   ],
+   "original_xy": [
+    65,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 27.01895473,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 109
+  },
+  {
+   "station": 110,
+   "param_angle_ccw_deg": 43.728814,
+   "drawn_xy": [
+    64.8976,
+    66.7926
+   ],
+   "original_xy": [
+    65,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 27.01895473,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 110
+  },
+  {
+   "station": 111,
+   "param_angle_ccw_deg": 45.762712,
+   "drawn_xy": [
+    64.3479,
+    66.238
+   ],
+   "original_xy": [
+    64,
+    66
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 28.8667388,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 111
+  },
+  {
+   "station": 112,
+   "param_angle_ccw_deg": 47.79661,
+   "drawn_xy": [
+    63.7788,
+    65.7032
+   ],
+   "original_xy": [
+    64,
+    66
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 28.8667388,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 112
+  },
+  {
+   "station": 113,
+   "param_angle_ccw_deg": 49.830508,
+   "drawn_xy": [
+    63.1911,
+    65.1889
+   ],
+   "original_xy": [
+    63,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 30.7071582,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 113
+  },
+  {
+   "station": 114,
+   "param_angle_ccw_deg": 51.864407,
+   "drawn_xy": [
+    62.5855,
+    64.6959
+   ],
+   "original_xy": [
+    63,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": true,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 30.7071582,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 114
+  },
+  {
+   "station": 115,
+   "param_angle_ccw_deg": 53.898305,
+   "drawn_xy": [
+    61.9628,
+    64.2246
+   ],
+   "original_xy": [
+    62,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": true,
+   "merged_supported": true,
+   "director_axis_degrees": 32.52390948,
+   "sensor_role": "strip-overlap independent return",
+   "sample": 115
+  },
+  {
+   "station": 116,
+   "param_angle_ccw_deg": 55.932203,
+   "drawn_xy": [
+    61.3238,
+    63.7757
+   ],
+   "original_xy": [
+    61,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 33.59814079,
+   "sensor_role": "initial master observation",
+   "sample": 116
+  },
+  {
+   "station": 117,
+   "param_angle_ccw_deg": 57.966102,
+   "drawn_xy": [
+    60.6693,
+    63.3498
+   ],
+   "original_xy": [
+    61,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 34.30529982,
+   "sensor_role": "initial master observation",
+   "sample": 117
+  },
+  {
+   "station": 118,
+   "param_angle_ccw_deg": 60.0,
+   "drawn_xy": [
+    60.0,
+    62.9474
+   ],
+   "original_xy": [
+    60,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 35.40864916,
+   "sensor_role": "initial master observation",
+   "sample": 118
+  },
+  {
+   "station": 119,
+   "param_angle_ccw_deg": 62.033898,
+   "drawn_xy": [
+    59.3169,
+    62.569
+   ],
+   "original_xy": [
+    59,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 36.56423011,
+   "sensor_role": "initial master observation",
+   "sample": 119
+  },
+  {
+   "station": 120,
+   "param_angle_ccw_deg": 64.067797,
+   "drawn_xy": [
+    58.6208,
+    62.2151
+   ],
+   "original_xy": [
+    59,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 37.16072869,
+   "sensor_role": "initial master observation",
+   "sample": 120
+  },
+  {
+   "station": 121,
+   "param_angle_ccw_deg": 66.101695,
+   "drawn_xy": [
+    57.9125,
+    61.8861
+   ],
+   "original_xy": [
+    58,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 38.32875516,
+   "sensor_role": "initial master observation",
+   "sample": 121
+  },
+  {
+   "station": 122,
+   "param_angle_ccw_deg": 68.135593,
+   "drawn_xy": [
+    57.193,
+    61.5825
+   ],
+   "original_xy": [
+    57,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 39.54218003,
+   "sensor_role": "initial master observation",
+   "sample": 122
+  },
+  {
+   "station": 123,
+   "param_angle_ccw_deg": 70.169492,
+   "drawn_xy": [
+    56.4633,
+    61.3046
+   ],
+   "original_xy": [
+    56,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 41.22544419,
+   "sensor_role": "initial master observation",
+   "sample": 123
+  },
+  {
+   "station": 124,
+   "param_angle_ccw_deg": 72.20339,
+   "drawn_xy": [
+    55.7241,
+    61.0528
+   ],
+   "original_xy": [
+    56,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 41.22544419,
+   "sensor_role": "initial master observation",
+   "sample": 124
+  },
+  {
+   "station": 125,
+   "param_angle_ccw_deg": 74.237288,
+   "drawn_xy": [
+    54.9764,
+    60.8273
+   ],
+   "original_xy": [
+    55,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 42.47089266,
+   "sensor_role": "initial master observation",
+   "sample": 125
+  },
+  {
+   "station": 126,
+   "param_angle_ccw_deg": 76.271186,
+   "drawn_xy": [
+    54.2212,
+    60.6285
+   ],
+   "original_xy": [
+    54,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 43.74701414,
+   "sensor_role": "initial master observation",
+   "sample": 126
+  },
+  {
+   "station": 127,
+   "param_angle_ccw_deg": 78.305085,
+   "drawn_xy": [
+    53.4594,
+    60.4567
+   ],
+   "original_xy": [
+    53,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -44.70962734,
+   "sensor_role": "initial master observation",
+   "sample": 127
+  },
+  {
+   "station": 128,
+   "param_angle_ccw_deg": 80.338983,
+   "drawn_xy": [
+    52.692,
+    60.312
+   ],
+   "original_xy": [
+    53,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -44.70962734,
+   "sensor_role": "initial master observation",
+   "sample": 128
+  },
+  {
+   "station": 129,
+   "param_angle_ccw_deg": 82.372881,
+   "drawn_xy": [
+    51.92,
+    60.1946
+   ],
+   "original_xy": [
+    52,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -43.43943047,
+   "sensor_role": "initial master observation",
+   "sample": 129
+  },
+  {
+   "station": 130,
+   "param_angle_ccw_deg": 84.40678,
+   "drawn_xy": [
+    51.1442,
+    60.1047
+   ],
+   "original_xy": [
+    51,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -42.15398486,
+   "sensor_role": "initial master observation",
+   "sample": 130
+  },
+  {
+   "station": 131,
+   "param_angle_ccw_deg": 86.440678,
+   "drawn_xy": [
+    50.3658,
+    60.0424
+   ],
+   "original_xy": [
+    50,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -40.85769999,
+   "sensor_role": "initial master observation",
+   "sample": 131
+  },
+  {
+   "station": 132,
+   "param_angle_ccw_deg": 88.474576,
+   "drawn_xy": [
+    49.5857,
+    60.0078
+   ],
+   "original_xy": [
+    50,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -40.85769999,
+   "sensor_role": "initial master observation",
+   "sample": 132
+  },
+  {
+   "station": 133,
+   "param_angle_ccw_deg": 90.508475,
+   "drawn_xy": [
+    48.8048,
+    60.0009
+   ],
+   "original_xy": [
+    49,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -39.55694199,
+   "sensor_role": "initial master observation",
+   "sample": 133
+  },
+  {
+   "station": 134,
+   "param_angle_ccw_deg": 92.542373,
+   "drawn_xy": [
+    48.0241,
+    60.0217
+   ],
+   "original_xy": [
+    48,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -38.25560569,
+   "sensor_role": "initial master observation",
+   "sample": 134
+  },
+  {
+   "station": 135,
+   "param_angle_ccw_deg": 94.576271,
+   "drawn_xy": [
+    47.2447,
+    60.0701
+   ],
+   "original_xy": [
+    47,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -36.95978443,
+   "sensor_role": "initial master observation",
+   "sample": 135
+  },
+  {
+   "station": 136,
+   "param_angle_ccw_deg": 96.610169,
+   "drawn_xy": [
+    46.4675,
+    60.1462
+   ],
+   "original_xy": [
+    46,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -35.67480367,
+   "sensor_role": "initial master observation",
+   "sample": 136
+  },
+  {
+   "station": 137,
+   "param_angle_ccw_deg": 98.644068,
+   "drawn_xy": [
+    45.6935,
+    60.2499
+   ],
+   "original_xy": [
+    46,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -35.67480367,
+   "sensor_role": "initial master observation",
+   "sample": 137
+  },
+  {
+   "station": 138,
+   "param_angle_ccw_deg": 100.677966,
+   "drawn_xy": [
+    44.9236,
+    60.3809
+   ],
+   "original_xy": [
+    45,
+    60
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -34.40428595,
+   "sensor_role": "initial master observation",
+   "sample": 138
+  },
+  {
+   "station": 139,
+   "param_angle_ccw_deg": 102.711864,
+   "drawn_xy": [
+    44.1589,
+    60.5392
+   ],
+   "original_xy": [
+    44,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -32.86062859,
+   "sensor_role": "initial master observation",
+   "sample": 139
+  },
+  {
+   "station": 140,
+   "param_angle_ccw_deg": 104.745763,
+   "drawn_xy": [
+    43.4003,
+    60.7246
+   ],
+   "original_xy": [
+    43,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -31.58463276,
+   "sensor_role": "initial master observation",
+   "sample": 140
+  },
+  {
+   "station": 141,
+   "param_angle_ccw_deg": 106.779661,
+   "drawn_xy": [
+    42.6488,
+    60.9367
+   ],
+   "original_xy": [
+    43,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -31.58463276,
+   "sensor_role": "initial master observation",
+   "sample": 141
+  },
+  {
+   "station": 142,
+   "param_angle_ccw_deg": 108.813559,
+   "drawn_xy": [
+    41.9052,
+    61.1754
+   ],
+   "original_xy": [
+    42,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -30.33936034,
+   "sensor_role": "initial master observation",
+   "sample": 142
+  },
+  {
+   "station": 143,
+   "param_angle_ccw_deg": 110.847458,
+   "drawn_xy": [
+    41.1706,
+    61.4403
+   ],
+   "original_xy": [
+    41,
+    61
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -29.1297013,
+   "sensor_role": "initial master observation",
+   "sample": 143
+  },
+  {
+   "station": 144,
+   "param_angle_ccw_deg": 112.881356,
+   "drawn_xy": [
+    40.4459,
+    61.7311
+   ],
+   "original_xy": [
+    40,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -27.44256455,
+   "sensor_role": "initial master observation",
+   "sample": 144
+  },
+  {
+   "station": 145,
+   "param_angle_ccw_deg": 114.915254,
+   "drawn_xy": [
+    39.7319,
+    62.0475
+   ],
+   "original_xy": [
+    40,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -27.44256455,
+   "sensor_role": "initial master observation",
+   "sample": 145
+  },
+  {
+   "station": 146,
+   "param_angle_ccw_deg": 116.949153,
+   "drawn_xy": [
+    39.0296,
+    62.389
+   ],
+   "original_xy": [
+    39,
+    62
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -26.27408668,
+   "sensor_role": "initial master observation",
+   "sample": 146
+  },
+  {
+   "station": 147,
+   "param_angle_ccw_deg": 118.983051,
+   "drawn_xy": [
+    38.3399,
+    62.7552
+   ],
+   "original_xy": [
+    38,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -24.52250843,
+   "sensor_role": "initial master observation",
+   "sample": 147
+  },
+  {
+   "station": 148,
+   "param_angle_ccw_deg": 121.016949,
+   "drawn_xy": [
+    37.6636,
+    63.1457
+   ],
+   "original_xy": [
+    38,
+    63
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -24.52250843,
+   "sensor_role": "initial master observation",
+   "sample": 148
+  },
+  {
+   "station": 149,
+   "param_angle_ccw_deg": 123.050847,
+   "drawn_xy": [
+    37.0016,
+    63.5599
+   ],
+   "original_xy": [
+    37,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -22.71162337,
+   "sensor_role": "initial master observation",
+   "sample": 149
+  },
+  {
+   "station": 150,
+   "param_angle_ccw_deg": 125.084746,
+   "drawn_xy": [
+    36.3547,
+    63.9973
+   ],
+   "original_xy": [
+    36,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -21.63823342,
+   "sensor_role": "initial master observation",
+   "sample": 150
+  },
+  {
+   "station": 151,
+   "param_angle_ccw_deg": 127.118644,
+   "drawn_xy": [
+    35.7237,
+    64.4575
+   ],
+   "original_xy": [
+    36,
+    64
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -21.63823342,
+   "sensor_role": "initial master observation",
+   "sample": 151
+  },
+  {
+   "station": 152,
+   "param_angle_ccw_deg": 129.152542,
+   "drawn_xy": [
+    35.1095,
+    64.9397
+   ],
+   "original_xy": [
+    35,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82048086,
+   "sensor_role": "initial master observation",
+   "sample": 152
+  },
+  {
+   "station": 153,
+   "param_angle_ccw_deg": 131.186441,
+   "drawn_xy": [
+    34.5127,
+    65.4434
+   ],
+   "original_xy": [
+    35,
+    65
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -19.82048086,
+   "sensor_role": "initial master observation",
+   "sample": 153
+  },
+  {
+   "station": 154,
+   "param_angle_ccw_deg": 133.220339,
+   "drawn_xy": [
+    33.9343,
+    65.968
+   ],
+   "original_xy": [
+    34,
+    66
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -17.9805115,
+   "sensor_role": "initial master observation",
+   "sample": 154
+  },
+  {
+   "station": 155,
+   "param_angle_ccw_deg": 135.254237,
+   "drawn_xy": [
+    33.3748,
+    66.5128
+   ],
+   "original_xy": [
+    33,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13384166,
+   "sensor_role": "initial master observation",
+   "sample": 155
+  },
+  {
+   "station": 156,
+   "param_angle_ccw_deg": 137.288136,
+   "drawn_xy": [
+    32.835,
+    67.0771
+   ],
+   "original_xy": [
+    33,
+    67
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -16.13384166,
+   "sensor_role": "initial master observation",
+   "sample": 156
+  },
+  {
+   "station": 157,
+   "param_angle_ccw_deg": 139.322034,
+   "drawn_xy": [
+    32.3155,
+    67.6603
+   ],
+   "original_xy": [
+    32,
+    68
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -14.29329314,
+   "sensor_role": "initial master observation",
+   "sample": 157
+  },
+  {
+   "station": 158,
+   "param_angle_ccw_deg": 141.355932,
+   "drawn_xy": [
+    31.8171,
+    68.2614
+   ],
+   "original_xy": [
+    32,
+    68
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -14.29329314,
+   "sensor_role": "initial master observation",
+   "sample": 158
+  },
+  {
+   "station": 159,
+   "param_angle_ccw_deg": 143.389831,
+   "drawn_xy": [
+    31.3403,
+    68.8799
+   ],
+   "original_xy": [
+    31,
+    69
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -12.4763809,
+   "sensor_role": "initial master observation",
+   "sample": 159
+  },
+  {
+   "station": 160,
+   "param_angle_ccw_deg": 145.423729,
+   "drawn_xy": [
+    30.8858,
+    69.5149
+   ],
+   "original_xy": [
+    31,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -11.40178836,
+   "sensor_role": "initial master observation",
+   "sample": 160
+  },
+  {
+   "station": 161,
+   "param_angle_ccw_deg": 147.457627,
+   "drawn_xy": [
+    30.4541,
+    70.1657
+   ],
+   "original_xy": [
+    30,
+    70
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -10.69464875,
+   "sensor_role": "initial master observation",
+   "sample": 161
+  },
+  {
+   "station": 162,
+   "param_angle_ccw_deg": 149.491525,
+   "drawn_xy": [
+    30.0458,
+    70.8314
+   ],
+   "original_xy": [
+    30,
+    71
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -9.59102888,
+   "sensor_role": "initial master observation",
+   "sample": 162
+  },
+  {
+   "station": 163,
+   "param_angle_ccw_deg": 151.525424,
+   "drawn_xy": [
+    29.6614,
+    71.5111
+   ],
+   "original_xy": [
+    30,
+    72
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -8.43589964,
+   "sensor_role": "initial master observation",
+   "sample": 163
+  },
+  {
+   "station": 164,
+   "param_angle_ccw_deg": 153.559322,
+   "drawn_xy": [
+    29.3013,
+    72.204
+   ],
+   "original_xy": [
+    29,
+    72
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -7.83992602,
+   "sensor_role": "initial master observation",
+   "sample": 164
+  },
+  {
+   "station": 165,
+   "param_angle_ccw_deg": 155.59322,
+   "drawn_xy": [
+    28.966,
+    72.9093
+   ],
+   "original_xy": [
+    29,
+    73
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -6.6706494,
+   "sensor_role": "initial master observation",
+   "sample": 165
+  },
+  {
+   "station": 166,
+   "param_angle_ccw_deg": 157.627119,
+   "drawn_xy": [
+    28.656,
+    73.6261
+   ],
+   "original_xy": [
+    29,
+    74
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -5.45730342,
+   "sensor_role": "initial master observation",
+   "sample": 166
+  },
+  {
+   "station": 167,
+   "param_angle_ccw_deg": 159.661017,
+   "drawn_xy": [
+    28.3716,
+    74.3534
+   ],
+   "original_xy": [
+    28,
+    74
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -4.98376985,
+   "sensor_role": "initial master observation",
+   "sample": 167
+  },
+  {
+   "station": 168,
+   "param_angle_ccw_deg": 161.694915,
+   "drawn_xy": [
+    28.1133,
+    75.0903
+   ],
+   "original_xy": [
+    28,
+    75
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -3.77490496,
+   "sensor_role": "initial master observation",
+   "sample": 168
+  },
+  {
+   "station": 169,
+   "param_angle_ccw_deg": 163.728814,
+   "drawn_xy": [
+    27.8812,
+    75.836
+   ],
+   "original_xy": [
+    28,
+    76
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -2.52979362,
+   "sensor_role": "initial master observation",
+   "sample": 169
+  },
+  {
+   "station": 170,
+   "param_angle_ccw_deg": 165.762712,
+   "drawn_xy": [
+    27.6757,
+    76.5894
+   ],
+   "original_xy": [
+    28,
+    77
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -1.25335112,
+   "sensor_role": "initial master observation",
+   "sample": 170
+  },
+  {
+   "station": 171,
+   "param_angle_ccw_deg": 167.79661,
+   "drawn_xy": [
+    27.4971,
+    77.3496
+   ],
+   "original_xy": [
+    27,
+    77
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": -0.9586073,
+   "sensor_role": "initial master observation",
+   "sample": 171
+  },
+  {
+   "station": 172,
+   "param_angle_ccw_deg": 169.830508,
+   "drawn_xy": [
+    27.3456,
+    78.1157
+   ],
+   "original_xy": [
+    27,
+    78
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 0.29106321,
+   "sensor_role": "initial master observation",
+   "sample": 172
+  },
+  {
+   "station": 173,
+   "param_angle_ccw_deg": 171.864407,
+   "drawn_xy": [
+    27.2214,
+    78.8866
+   ],
+   "original_xy": [
+    27,
+    79
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 1.5598844,
+   "sensor_role": "initial master observation",
+   "sample": 173
+  },
+  {
+   "station": 174,
+   "param_angle_ccw_deg": 173.898305,
+   "drawn_xy": [
+    27.1246,
+    79.6615
+   ],
+   "original_xy": [
+    27,
+    80
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 2.84640337,
+   "sensor_role": "initial master observation",
+   "sample": 174
+  },
+  {
+   "station": 175,
+   "param_angle_ccw_deg": 175.932203,
+   "drawn_xy": [
+    27.0554,
+    80.4394
+   ],
+   "original_xy": [
+    27,
+    80
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 2.84640337,
+   "sensor_role": "initial master observation",
+   "sample": 175
+  },
+  {
+   "station": 176,
+   "param_angle_ccw_deg": 177.966102,
+   "drawn_xy": [
+    27.0139,
+    81.2192
+   ],
+   "original_xy": [
+    27,
+    81
+   ],
+   "master_supported": true,
+   "master_status_code": 0,
+   "strip_promised_robust": false,
+   "strip_intersect_nominal": false,
+   "merged_supported": true,
+   "director_axis_degrees": 4.14103462,
+   "sensor_role": "initial master observation",
+   "sample": 176
+  }
+ ],
+ "signed_charge": 0.5,
+ "decision": "supported",
+ "supported_samples": 177,
+ "missing_samples": 0,
+ "overall_decision": "ADOPT the left-lane strip (64.5,47)->(78.5,117, w=12); it is gate-legal and robustly covers all 22 missing stations under +-0.25 drift. Strip-restricted replay with n7-one-window-left-charge.zip recomputes signed charge 0.5 (decision=supported); the right ring still owes its 22 arc stations this trip."
+}

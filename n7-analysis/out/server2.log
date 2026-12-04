@@ -1,0 +1,24 @@
+ * Serving Flask app 'nematicweave.web'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:20692
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [04/Dec/2026 05:22:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:22:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:01] "GET /api/findings HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:02] "GET /api/findings/finding-0c291fc2d7dcd7e453584a5951ae8d/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:02] "GET /api/findings/finding-799ca9ab2f6390c18b75a1e5ea96ce/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:02] "GET /api/findings/finding-14f553315b406e942b85cd75a9554a/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:02] "GET /api/findings/finding-2f469485b94f7a45f157723ab5c578/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:03] "GET /api/findings/finding-e0de4b41ca8b6910bbd2285c50b5ea/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:03] "GET /api/findings/finding-f8fab2c945ba3831b8c04b11e6b27b/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:03] "GET /api/findings/finding-3e93c5a0a6b35ec33d15266892a717/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:03] "GET /api/findings/finding-5e2c2229265ab35aa75bf5ec739e2d/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:03] "GET /api/findings/finding-ad833b127a6c21501fd9ff8fa2219a/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:56] "POST /api/exchange/preview HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:23:56] "GET /api/findings/finding-0c291fc2d7dcd7e453584a5951ae8d HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:24:22] "GET /api/findings/finding-799ca9ab2f6390c18b75a1e5ea96ce HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:24:22] "POST /api/exchange/preview HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:24:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:25:27] "GET /health HTTP/1.1" 200 -

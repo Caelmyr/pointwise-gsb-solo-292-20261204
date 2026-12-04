@@ -1,0 +1,31 @@
+{
+  "angle_convention": "zero to right, positive counterclockwise in material coordinates",
+  "angles_degrees": [
+    0.0,
+    22.5,
+    45.0,
+    67.5
+  ],
+  "camera_bit_depth": 16,
+  "centers_xy": [
+    [
+      49,
+      82
+    ],
+    [
+      141,
+      82
+    ]
+  ],
+  "kind": "crossed",
+  "label": "SIMULATED teaching film N-7",
+  "native_width_height": [
+    196,
+    136
+  ],
+  "physical_material": "N-7",
+  "pixel_pitch_um": 3.4,
+  "ring_radius_px": 22,
+  "single_revisit_window_max_width_px": 27,
+  "synthetic": true
+}
